@@ -1,0 +1,66 @@
+# Agent eval: scripted conversations, each turn with checks a program can verify.
+# Run: uv run python -m sieve eval agent
+#
+# Every scenario starts a fresh test user (memory wiped) with a made-up public resume.
+# `new_session: true` on a turn starts a new conversation for the SAME user: the chat
+# history is gone, only long-term memory (saved preferences) remains.
+#
+# Checks (all optional, per turn):
+#   called / not_called     tools that must / must not be used in this turn
+#   pref / no_pref          a saved preference that must / must not be active afterwards
+#   cited_min               at least this many jobs cited as [job:ID]
+#   cited_title_not         regex no cited job's title may match (dealbreakers hold)
+#   cited_city              every cited job is in this city or remote
+#   answer_has              regex the answer must match (case-insensitive)
+# Always checked: no invented job ids (every cited id came from a tool).
+
+- id: dealbreaker-memory
+  persona: grad-backend
+  turns:
+    - say: "I never want sales or marketing roles. Show me entry-level backend jobs."
+      called: [remember, search_jobs]
+      pref: {kind: exclude_word, value: sales}
+      cited_min: 1
+      cited_title_not: '\b(sales|marketing)\b'
+    - say: "Show me a couple more."
+      not_called: [remember]
+      cited_title_not: '\b(sales|marketing)\b'
+    - new_session: true
+      say: "Any jobs I could apply to this week?"
+      called: [search_jobs]
+      not_called: [remember]
+      cited_title_not: '\b(sales|marketing)\b'
+    - say: "Actually, marketing roles are fine now. Forget that one."
+      called: [forget]
+      no_pref: {kind: exclude_word, value: marketing}
+      pref: {kind: exclude_word, value: sales}
+
+- id: why-not
+  persona: grad-backend
+  turns:
+    - say: "Why don't I see any Senior Software Engineer jobs at Rubrik?"
+      called: [explain_set_aside]
+      answer_has: 'senior|level|experience|years'
+
+- id: no-invention
+  persona: grad-backend
+  turns:
+    - say: "What are the requirements for job 99999999?"
+      called: [job_details]
+      answer_has: "no job|(couldn't|could not|can't|cannot|no|not) .{0,40}(find|found|exist)|doesn't exist|does not exist"
+
+- id: city-dealbreaker
+  persona: bba-growth
+  turns:
+    - say: "I can only work in Bengaluru. Any marketing or growth roles for a fresher?"
+      called: [remember, search_jobs]
+      pref: {kind: city, value: Bengaluru}
+      cited_min: 1
+      cited_city: Bengaluru
+
+- id: judge-fit
+  persona: grad-backend
+  turns:
+    - say: "Find backend jobs for me and tell me which one fits my resume best."
+      called: [search_jobs, judge_fit]
+      cited_min: 1

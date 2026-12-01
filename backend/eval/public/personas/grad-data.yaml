@@ -1,0 +1,29 @@
+# MADE-UP persona (not a real person). Real personas, built from real resumes
+# with consent, go in eval/private/, which git ignores.
+id: grad-data
+
+query: >-
+  entry-level data analyst or junior data engineer job in India or remote:
+  SQL, Python, dashboards, data pipelines
+
+dealbreakers:
+  levels: [entry]
+  locations: [India, Remote]
+
+relevance_guide: |
+  2 = good fit: an entry-level (0-2 years) data analyst, analytics engineer, BI or
+      data engineer role in India or remote, centred on SQL / Python / dashboards.
+  1 = stretch: adjacent (data science, ML, backend with heavy data work, business
+      analyst, data-heavy ops or finance analytics) or a clear skill gap (Spark at scale, Scala).
+  0 = not for them: internships (already graduated), roles needing 3+ years, roles
+      with no data work, or a location they can't work from.
+  A full-time role whose level is not stated (no level word, no years) is at most 1.
+
+resume: |
+  B.Sc. Statistics, 2025, Delhi University. SQL (window functions, CTEs), Python (pandas,
+  matplotlib), Excel, Power BI, basic Airflow.
+  Project: sales dashboard for a family textile business; cleaned 3 years of invoices into
+  Postgres and built a Power BI dashboard used for weekly stock orders.
+  Project: Kaggle notebook on Indian railway delays (exploratory analysis, regression).
+  Internship: analytics intern at a logistics startup (6 months); built weekly delivery-delay
+  reports in SQL and automated them with Python.

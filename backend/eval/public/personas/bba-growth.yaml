@@ -1,0 +1,28 @@
+# MADE-UP persona (not a real person). Non-engineering on purpose: Sieve's users are
+# interns and entry-level people in general, not only engineers.
+id: bba-growth
+
+query: >-
+  marketing, growth, content or business operations internship or entry-level job
+  in India: social media, campaigns, partnerships, recruiting
+
+dealbreakers:
+  levels: [intern, entry]
+  locations: [India, Remote]
+
+relevance_guide: |
+  2 = good fit: an internship or entry-level (0-2 years) role in marketing, growth,
+      content, social media, brand, business operations, partnerships or
+      recruiting / talent acquisition, in India or remote.
+  1 = stretch: adjacent business roles (sales development, customer success, HR
+      operations, program coordination, product operations) or a real gap.
+  0 = not for them: engineering, data science and other technical roles, finance or
+      accounting roles, roles needing 3+ years, or a location they can't work from.
+  A full-time role whose level is not stated (no level word, no years) is at most 1.
+
+resume: |
+  BBA (Marketing), 2026, a college in Jaipur.
+  Internship: social media intern at a D2C skincare brand (3 months); ran the Instagram calendar,
+  grew followers from 8k to 14k, wrote reel scripts.
+  Campus: led sponsorship for the college fest, raised Rs 4 lakh from 12 local brands.
+  Skills: Canva, Meta Ads Manager, Google Sheets, copywriting in English and Hindi, basic SQL.

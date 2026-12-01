@@ -1,0 +1,32 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# local database files
+.pgdata/
+
+# python
+__pycache__/
+*.py[oc]
+.venv/
+.pytest_cache/
+build/
+dist/
+*.egg-info
+
+# node (web UI, later)
+node_modules/
+.next/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# personal application notes (not part of the project)
+docs/private/
+
+# evaluation data about real people (personas built from real resumes, their labels, reports)
+backend/eval/private/

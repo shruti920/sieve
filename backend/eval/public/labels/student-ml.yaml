@@ -1,0 +1,587 @@
+# Labels for persona 'student-ml'. grade: 0/1/2 per the persona's relevance_guide.
+# by: who gave the grade ('human' or 'claude-draft'). Edit freely, or run
+#   uv run python -m sieve eval label student-ml
+- key: greenhouse:anthropic:5486776008
+  title: Applied AI Architect, Beneficial Deployment
+  company: Anthropic
+  location: Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: f0989eb01fef10bdc7676d2cbdcdad0e972fcf463cb582fd55f1f260cf6bac11
+- key: greenhouse:anthropic:5460524008
+  title: Regional Research Economist, Economic Research
+  company: Anthropic
+  location: Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: e28b7b423b5d4d7a322e88216b52abbf87dac17583c63ed74ac7d8de4f0c3f2d
+- key: ashby:atlan:dbb8cec5-f9b8-46af-bbbe-9638c5646638
+  title: AI Native Builder - Frontend
+  company: Atlan
+  location: India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 7f1d3a9b808c77a00200b4f9f16abdc1a73f18955c0dcbbf81708c9d30de1e5f
+- key: ashby:atlan:c6bb032c-6ac8-4b59-915c-d59b6f3a86f8
+  title: AI Native Builder/Architect
+  company: Atlan
+  location: India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 5ab0eee1f9518eeb1c5982ab0f33161a2cce44696a93909d19747f4cb8c8b1ec
+- key: ashby:atlan:8e3252f6-90fc-4ec5-abb7-6363df2df55a
+  title: Business Development Representative
+  company: Atlan
+  location: India
+  grade: 0
+  by: claude-draft
+  reason: full-time sales
+  content_hash: ebc01254249fa7a2e8c4db17ee6bced4ccdaa0fc7fc326be26c1dfb526038465
+- key: ashby:bolna:131e206f-3fd9-4905-9f4c-c3fdc4c32cc9
+  title: AI Solutions Engineer
+  company: Bolna
+  location: Bengaluru / Delhi
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: c1b2d481db2b4761e5be3faf8c24666c58d45423a0f2bf4016fcf7e56466a2d5
+- key: ashby:bolna:13723577-e495-4ba5-b604-356d9465ff03
+  title: Conversation Quality Analyst
+  company: Bolna
+  location: Bengaluru / Delhi
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: d1c2b8225effb50c74ff606181bf5ae98588130b5fb53d7687959cd370e61bf3
+- key: ashby:bolna:dae9d4f0-fcef-478d-a774-86e80eb437ac
+  title: Product Engineer, Voice AI
+  company: Bolna
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 247f814b85092ce14257cc011996c8e3c034f3e2579502b46dbfa6bceab4e288
+- key: ashby:clickhouse:68a6a77c-f289-474f-987c-42bea4faca40
+  title: Technical Account Manager Architect - India
+  company: Clickhouse
+  location: India
+  grade: 0
+  by: claude-draft
+  reason: full-time role, not an internship
+  content_hash: 726806668b00abf1e3e958dd4a7af6a703b29714656442ba4a6a9370b3f5445c
+- key: greenhouse:coinbase:7985187
+  title: Machine Learning Engineer
+  company: Coinbase
+  location: Remote - India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 9ae3107e03fddfbd3dd9710b2c1a9f6e4dcbf394bdbe6812906c6e4b298981df
+- key: ashby:composio:64bda86f-f25f-42f3-9d1a-b6ad3d736ca2
+  title: APM - integrations
+  company: Composio
+  location: Bangalore
+  grade: 0
+  by: claude-draft
+  reason: full-time APM, 2-4 years
+  content_hash: 1b74ab746b3b4cc057a84d84b059e14efc9915c1ce40dcba9fa5551cf495ab3a
+- key: ashby:composio:cceb9883-7967-45a9-8e37-ed72cec3deff
+  title: Product  Ops Intern
+  company: Composio
+  location: Bangalore
+  grade: 1
+  by: claude-draft
+  reason: intern building AI agents/automations (ops role, some AI)
+  content_hash: 9a771e1d36f79f793937b0a2f09b72471b6bc27fb98fe16743132ff83a1c04b1
+- key: lever:cred:913a6616-78c9-4ca3-8c92-67ddea8a80df
+  title: fraud analytics engineer
+  company: Cred
+  location: bengaluru
+  grade: 0
+  by: claude-draft
+  reason: full-time fraud analyst
+  content_hash: 96707f806123ca6aaf91b68f8105367b30a8b78a021e0b372c11402da14e575b
+- key: greenhouse:databricks:8657549002
+  title: Solutions Architect (Genie)
+  company: Databricks
+  location: Bengaluru, India; Delhi, India; India; Mumbai, India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 7ecce3141709666c48c6bbbaedcf16e9cecf4d0614af34d220940b0ff94105ae
+- key: greenhouse:devrev:5831999004
+  title: 'Solution Engineer : Delhi'
+  company: DevRev
+  location: India Remote
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 621f82592e2a768a4c79a068c16bc0fbb33d346c78c91202e028def2a491debd
+- key: greenhouse:devrev:6139498004
+  title: 'Solution Engineer : Mumbai'
+  company: DevRev
+  location: Mumbai, India
+  grade: 0
+  by: claude-draft
+  reason: full-time solutions engineer
+  content_hash: e95365f59eb44b99f1ecb50612f81f898aa1878b631671c640018fda31b4ee5d
+- key: ashby:elevenlabs:277de6ad-3db5-4b96-afb5-cec3d797e788
+  title: Enterprise Account Executive - India
+  company: Elevenlabs
+  location: India
+  grade: 0
+  by: claude-draft
+  reason: full-time sales
+  content_hash: 1b85bea42d2495eb9c76ec31a9506be213d3417d5e081717c03c4e55cb65ef69
+- key: ashby:ema:5224df3c-9bef-406d-8b0c-381f2055c6c4
+  title: Solutions Engineer
+  company: Ema
+  location: India - Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: ac397251dec8b1d52866126a7d25036658c6ba8afbe3d7ba09bc487236bdd4fb
+- key: lever:fampay:cf014ef0-218a-4041-a238-ff91c7b9a5bc
+  title: Backend Engineering Intern
+  company: Fampay
+  location: Bengaluru
+  grade: 1
+  by: claude-draft
+  reason: backend engineering internship without ML; dates not stated
+  content_hash: 0bc9adbad21d9a66c27ea9dfc7e864da04f20d7c39e2c8ad33624830f17a1ba0
+- key: lever:fampay:213870db-ddfd-4519-9a57-54691d89cca5
+  title: People Operations Intern
+  company: Fampay
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 4367f04a56f65c0e1e80cdf9a7bf54f81b8a0b1df12eb4a3e1837b0dd4ad8756
+- key: lever:fampay:bbbbbfd2-1855-4991-82d5-84ef57607c24
+  title: Security Engineer Intern
+  company: Fampay
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: fcaaab5eed24854f1b42b1ad6c7b168e0b46d4dd0d512211f19860fa7b196d18
+- key: greenhouse:gitlab:8940982002
+  title: Applied AI Engineer, Enterprise AI
+  company: GitLab
+  location: Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 7358b11ca1cfaed3071b248c7273be5d3b32f47c1d78ca480a3b978bfdc3d150
+- key: greenhouse:gitlab:8890971002
+  title: Intermediate Backend Engineer , Security Factory
+  company: GitLab
+  location: Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 761053fa26a88f553eb8ddb857a7397883a344b105fb97584a2908a5b7b5f3aa
+- key: greenhouse:gitlab:8775507002
+  title: Intermediate Backend Engineer, India
+  company: GitLab
+  location: Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 1f110f23e508c0186890f0247d7a5ae27ce964b401027921e7dea82abdb1f82c
+- key: greenhouse:gitlab:8861748002
+  title: People Systems Engineer
+  company: GitLab
+  location: Bangalore, India; Remote, Poland
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: e6ac1a8c0e6fd297ce641844e7f4682cc7673a63daf6a301d238f55e531e669b
+- key: greenhouse:gitlab:8887401002
+  title: Strategic Account Executive - India
+  company: GitLab
+  location: Remote, India
+  grade: 0
+  by: claude-draft
+  reason: full-time role, not an internship
+  content_hash: ae797506a8ad383e1c9648657ac126478b2f7855c1521958dfed40861982b430
+- key: greenhouse:groww:5049076101
+  title: Content - Intern
+  company: Groww
+  location: Bengaluru, India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: a8e0cf6ad158d4ed6ca6037b3ae01ab7f0ff3cc9b9e91b882608f745e5fb746c
+- key: greenhouse:hackerrank:8281055
+  title: AI Researcher Intern
+  company: HackerRank Careers
+  location: Onsite in Bangalore
+  grade: 1
+  by: claude-draft
+  reason: AI research internship, but for M.S./Ph.D. scholars only
+  content_hash: 539e9c2888afbc3bbc48a51bf042e2af1eb00a09f5808277b257eb135ac66a99
+- key: greenhouse:hackerrank:8273522
+  title: Deep Learning Research Engineer
+  company: HackerRank Careers
+  location: Hybrid in Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: a8df50b23877b6da1b5b7014e09d3d48aca4163ea9b4b4c9ea36c5f84f651c23
+- key: greenhouse:hackerrank:7461142
+  title: Forward Deployed Engineer
+  company: HackerRank Careers
+  location: Hybrid in Bengaluru, India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: d41f715ff92a7411c8a607624f357dd04e117678e87ec536dc2b98c83c6c1e1b
+- key: greenhouse:hackerrank:8229735
+  title: Software Development Engineer Intern
+  company: HackerRank Careers
+  location: Onsite in Bangalore
+  grade: 1
+  by: claude-draft
+  reason: software engineering internship without ML; 6 months Jan-June 2027 clashes with summer
+  content_hash: a0ddc0c8c1a8c7481bcb739ceaa0068960b727e5e012cca0014adc527fb4535c
+- key: greenhouse:hackerrank:8121555
+  title: Talent Acquisition Partner
+  company: HackerRank Careers
+  location: Hybrid in Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 61d2f4fa24ea150001db57370830fdd3c70d6bb60a7231b77d0d3715fc3589a0
+- key: ashby:harvey:6c87b165-99ad-484e-b34b-1cf2ab0c92d5
+  title: Research Engineer / Scientist, Data & Evals
+  company: Harvey
+  location: Remote
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 208774dda4cf91fb6974bdedcfd8292fdf9eb9e3be7a3de0ab5b01bb17956176
+- key: ashby:harvey:30df72cf-ee68-4194-864e-47745ca8b6e0
+  title: Research Engineer / Scientist, Reinforcement Learning
+  company: Harvey
+  location: Remote
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 9be6b205c33199e9807ac016ca017b586c01bceddb3316a163cfe0a357c176b4
+- key: ashby:harvey:9b63e15d-2d43-4c4a-94be-75908e942ea7
+  title: Research Engineer, Infrastructure
+  company: Harvey
+  location: Remote
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 4ea497dda49e644fffcbe5f855fba664ae77e8445981047b3c5777066d738be1
+- key: lever:meesho:73db1822-f3de-4f9f-a2b3-944ea0b03702
+  title: Software Engineer I - Backend  (Kirana Club)
+  company: Meesho
+  location: Bangalore, Karnataka
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: fd854283b278285f091f1640fd3ec68903306c333bf63f1becaeea1ee21fd712
+- key: greenhouse:observeai:5409244008
+  title: Interaction Designer
+  company: Observe.AI
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 5ee37365d6f0ae4bb378ceca0de42fa15497050351a095346d5f35195ab6ebdd
+- key: greenhouse:okta:8267278
+  title: Digital Solutions Manager (Recruiting Tech & Learning Platforms)
+  company: Okta
+  location: Bengaluru, India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 5a223e69d74c06fcef5c3a8d73b2eb31670b11d6a8801f985cb8f8cf367ce42f
+- key: ashby:openai:28cd6fe2-4096-426b-8b08-52a66458e2c6
+  title: Applied AI Architect
+  company: Openai
+  location: Delhi, India / Mumbai, India / Bangalore - Remote
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 3aeba61333febeef221450cab722950b8961b0e427a3fd1bdb7601c2469efa22
+- key: lever:paytm:426a6834-1397-4e65-94af-69874c790805
+  title: Intern - Talent Acquisition
+  company: Paytm
+  location: Gurugram, Haryana / Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: a681ca1c99ad2ff6466b784607fa8bd884826d2399c1af5be260e1f6252e91df
+- key: lever:paytm:0ecd9d93-e4f3-4dd0-a22e-852fec9b6e02
+  title: Intern- HR Onboarding
+  company: Paytm
+  location: Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: a68174af16afabe33b8cf6f7c67891e8ab0c8182ce365ef2e864a37d787f1e7a
+- key: lever:paytm:9d497980-2032-440c-8bac-63fb53938acc
+  title: Intern-Talent Acquisition
+  company: Paytm
+  location: Bangalore, Karnataka
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 92447aecf2125a2e395120a411e43be89b9de826eef9f5a623f15d4eaba5d22d
+- key: lever:paytm:c8886602-f1b7-4c08-b181-f4d36b2d0e80
+  title: Learning Experience Design Intern
+  company: Paytm
+  location: Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 2c192be076313b971dcba94e70b9bd0d54197a503ebe19cc67ceec6c4432c771
+- key: lever:paytm:c6b86cd8-7f07-4469-992b-8968ed92739e
+  title: Talent  Acquisition Internship
+  company: Paytm
+  location: Gurugram, Haryana
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 13ea93d74a7f5ccc422c0c8f1e49f07c0b384f626caae3ab8dbf36605abea67b
+- key: lever:paytm:6d7551f7-34c3-46a2-a4e4-18b29f15338c
+  title: Talent Acquisition Intern
+  company: Paytm
+  location: Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 80117d5aa08bac0afc4df8c7cb48001a3893440c214e7f6a9a66945e8fe6d80f
+- key: lever:paytm:88e8b698-8f03-4e09-9581-168f831fb3af
+  title: Talent Acquisition Intern - Bangalore
+  company: Paytm
+  location: Bangalore, Karnataka
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: d663c6b74a88763b7216d3311ea07f5c7a5e80e9f862286e78923be9288cddb2
+- key: lever:paytm:95eadc2b-27bf-40fe-b6e6-93aaeadd08f7
+  title: Talent Acquisition Intern - IT Recruitment
+  company: Paytm
+  location: Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: fab331f28ba0d5239adfc0236d6e0cce0c2abba625deef11ad98a339e34b82e3
+- key: lever:paytm:088a2cf3-101d-4ce8-91a7-880551d9cfd1
+  title: Talent Acquisition Intern- Product  hiring
+  company: Paytm
+  location: Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 11a13bf892de405825440958244c0a12163671027b61a310f163c61236f9c1bd
+- key: greenhouse:rubrik:8166514
+  title: ENG Project/ Program - Intern
+  company: Rubrik Job Board
+  location: Bangalore
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 351e52fc44fc17ba8c3d3e56d29de16bc1081fc84fe23512f20104c2fc85f1f7
+- key: greenhouse:rubrik:8345283
+  title: Product Management Intern
+  company: Rubrik Job Board
+  location: Bangalore
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 22a0c86029fa06f8131f452f460525ebfe4d2048dce40fea84eb6f069ca2a382
+- key: greenhouse:rubrik:8166537
+  title: Software Engineer (CPD) - Winter Intern
+  company: Rubrik Job Board
+  location: Bangalore
+  grade: 0
+  by: claude-draft
+  reason: only 2027 graduates of circuit branches
+  content_hash: 2fe5f7bc2d5c6bf4e4bc027d6f1ea37a61415a6422bed469bfd1ae81129f9e09
+- key: greenhouse:rubrik:8413157
+  title: Software Engineer (UI) - Winter Intern
+  company: Rubrik Job Board
+  location: Bangalore
+  grade: 0
+  by: claude-draft
+  reason: only 2027 graduates of circuit branches
+  content_hash: ef8e8b2930d85e592bcf37a964f0bcb01697afebce29144315e4bbbd21d59574
+- key: ashby:sarvam:7c42207a-bb56-413c-839f-9ad692df840e
+  title: Data Scientist - Evaluations, Chanakya
+  company: Sarvam
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: ecce09ad80752516452ddc77e1c87fe0e31c4ad22e9e09183814fadd9d81855e
+- key: ashby:sarvam:9d8a0c6b-c391-46bf-960d-1b733f999863
+  title: Deployment Strategist I (DS-1)
+  company: Sarvam
+  location: Mumbai
+  grade: 0
+  by: claude-draft
+  reason: full-time, 2 years
+  content_hash: 43bf08e9343da434bec9a34fd2fd944ca849061034fb0d47a4c67a9bed7dad3c
+- key: ashby:sarvam:dc047f4f-97be-4bb3-a9f1-cebbfc4de3e6
+  title: Embedded Data Scientist, Chanakya
+  company: Sarvam
+  location: Delhi
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: b9b0cfb169c5af559bf470649d7b0d15f2906356cf357ab40ed2559644d39a9b
+- key: ashby:sarvam:b2201b5e-1e96-497a-962c-bca1768f75fd
+  title: Embedded Infrastructure Engineer, Chanakya
+  company: Sarvam
+  location: Delhi
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 22c17cc2a7890301fbceb331e37fcbd23cc726c2e0953b0f84eb8c5da3c51af9
+- key: ashby:sarvam:bba82f34-1544-421e-a393-3edd8a5f4cb2
+  title: Marketing internship (brand & communication)
+  company: Sarvam
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: bc96a51d27c62bfe9a3c66a8388cc88357a7a4cfce03d3055b8c6d0c66efe68f
+- key: ashby:sarvam:12d53c76-3b0a-4ced-8320-aa746e962648
+  title: Marketing Operations Manager
+  company: Sarvam
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 08df8972d7c050eb0156c60675b5303e0de1297e8b50ceac993ea3faae095af8
+- key: ashby:sarvam:e7f783e8-6378-4158-97d5-48a397a91698
+  title: ML Ops Engineer, Chanakya
+  company: Sarvam
+  location: Delhi
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: fecdc486adb84faa32e5276c90520e2aa91b31e36e172aa722823ca2eceae375
+- key: ashby:sarvam:7d2faba2-21a1-4a8a-aff5-f708a6959195
+  title: Performance Engineer, Inference
+  company: Sarvam
+  location: Bengaluru / Chennai
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: b46a69d71fda037008ed76b40b9aabda9e68a9d53f40b6110b8bd3dddce30efc
+- key: ashby:sarvam:fcb15601-6440-41f7-aa79-b9992057a4b2
+  title: Platform Engineer - AI Infrastructure
+  company: Sarvam
+  location: Bengaluru / Chennai
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 0a04ef7c662a5fe6e5bf16e1fb229c8262d0eb301a3c15115e5d28377b100f33
+- key: ashby:sarvam:0371342b-5cb8-487b-9310-4d0eb5b37f47
+  title: Software Engineer - Model API Platform
+  company: Sarvam
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 7f23f4933d95653cf1d993c783ae65c49553335063c794c3c8b275d1cd1b9295
+- key: greenhouse:scaleai:4684808005
+  title: Support Systems Specialist (Zendesk, Routing & Analytics)
+  company: Scale AI
+  location: India
+  grade: 0
+  by: claude-draft
+  reason: full-time role, not an internship
+  content_hash: f85930f0daccb3055fc78590c4e358ff273cba0d6adbc87b47745ee5b34847db
+- key: greenhouse:sigmoid:8951153002
+  title: Data Scientist
+  company: Sigmoid
+  location: Bengaluru, Karnataka, India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: b42adfcf133f8dd74c84a7bba0a0e0f92c100e5a3d9726a9dd553b1856ec5a6d
+- key: ashby:smallest:f0879803-4119-4278-bcfc-4f0b25df943b
+  title: Software Engineer - Systems and Reliablity
+  company: Smallest
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: full-time role
+  content_hash: 62581672122078bd44a73cba2ee6020ad73db20f055041cd2e5633b9ca707682
+- key: ashby:supabase:3b5d54ca-741b-45ac-bd3f-31605a0d3541
+  title: AI Platform Engineer
+  company: Supabase
+  location: Remote, Global
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 529356f3a5cbe45267ade2d443847170c2a30a5b0be174533cd6d5ef428f382a
+- key: ashby:supabase:73ddf93b-fe0c-455d-ba27-cdde0d3fb94f
+  title: FinOps Data Engineer
+  company: Supabase
+  location: Remote, Global
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 663b166461a157431371a130a5d02d18ec829e08d521db7831940013352b4f53
+- key: ashby:supabase:b65287c7-2071-4bc6-8717-58c090e2a372
+  title: SDK Engineer - Python
+  company: Supabase
+  location: Remote, Global
+  grade: 0
+  by: claude-draft
+  reason: full-time role, not an internship
+  content_hash: 53f3af117a8f506542b2318eddfee45bfa883ad432d72f9ef2ad757a29da2085
+- key: smartrecruiters:swiggy:6000000001576673
+  title: Social Media Intern
+  company: SWIGGY
+  location: Mumbai, MH, India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 0a24860a46c322595ffd4f043754fb50952c647e5ae724e2aaf335e3199ffb23
+- key: greenhouse:togetherai:5180155007
+  title: AI Infrastructure System Engineer
+  company: Together AI
+  location: Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: 98803a8b82052f1061350f8cb27ee3510dd84d228dffc3ce7f33f0f6fabf47a1
+- key: smartrecruiters:unacademy:743999672726735
+  title: Software Engineer, Backend
+  company: Unacademy
+  location: Bengaluru, KA, India
+  grade: 0
+  by: claude-draft
+  reason: full-time; placeholder posting
+  content_hash: 893b0c11db5f1a05b2510c632637046802439f6bd7e39807b58ad2c6a1fbfb1a
+- key: smartrecruiters:vegrow:743999786023287
+  title: HR Intern
+  company: Vegrow
+  location: Bengaluru, KA, India
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: be862f266022c694a2fa9f655dfe630cf8c292121c29b936616beeab1ad34f34
+- key: lever:zeta:331526ff-cb2d-4b93-a812-ff37ebb7edc2
+  title: Intern
+  company: Zeta
+  location: Bangalore - WF
+  grade: 0
+  by: claude-draft
+  reason: full-time role or a non-ML internship
+  content_hash: e1ec5a9efc698de067465ad71bc37f52bc85bcd3c4ce0d2ca32317435b139da5

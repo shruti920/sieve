@@ -1,0 +1,27 @@
+# MADE-UP persona (not a real person).
+id: student-ml
+
+query: >-
+  machine learning or data science internship in India or remote: Python, PyTorch,
+  NLP, LLMs, model training and evaluation
+
+dealbreakers:
+  levels: [intern]
+  locations: [India, Remote]
+
+relevance_guide: |
+  2 = good fit: an internship in machine learning, data science, applied AI / LLM
+      engineering or AI research open to undergraduates, in India or remote.
+  1 = stretch: any software engineering internship, with or without ML (backend,
+      data engineering, analytics, AI-automation work), or an ML internship with a
+      gap (requires M.S./Ph.D., or dates that clash with a summer internship).
+  0 = not for them: full-time roles, non-engineering internships (HR, marketing,
+      sales, content), or a location they can't work from.
+
+resume: |
+  B.Tech Computer Science (AI and Data Science), 3rd year, a private university in Chennai.
+  Project: fine-tuned a small BERT model for Tamil-English code-mixed sentiment (F1 0.81).
+  Project: RAG question-answering over college regulations with sentence-transformers and FAISS.
+  Kaggle: bronze medal in a tabular competition (LightGBM, feature engineering).
+  Skills: Python, PyTorch, scikit-learn, pandas, Hugging Face Transformers, SQL, Git, basic Docker.
+  Coursework: linear algebra, probability, machine learning, deep learning.

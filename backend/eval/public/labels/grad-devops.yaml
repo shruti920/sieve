@@ -1,0 +1,1459 @@
+# Labels for persona 'grad-devops'. grade: 0/1/2 per the persona's relevance_guide.
+# by: who gave the grade ('human' or 'claude-draft'). Edit freely, or run
+#   uv run python -m sieve eval label grad-devops
+- key: ashby:atlan:8e3252f6-90fc-4ec5-abb7-6363df2df55a
+  title: Business Development Representative
+  company: Atlan
+  location: India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: ebc01254249fa7a2e8c4db17ee6bced4ccdaa0fc7fc326be26c1dfb526038465
+- key: ashby:baseten:64bdba5c-8cf6-473f-814c-1e86c8c66681
+  title: IT Systems Engineer
+  company: Baseten
+  location: Remote
+  grade: 0
+  by: claude-draft
+  reason: 'found by Stage 2b, asks 5+ years: LLM read: "5+ years in IT engineering or corporate security
+    engineering"'
+  content_hash: f1b972dda0e83bbe5d5217fbf4847e90b5f33d0f868b2090e8aa727bec37ea56
+- key: ashby:bolna:b193b75d-93b3-40b4-93fa-43a2c9d50583
+  title: GTM Associate
+  company: Bolna
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 0ed2bf2f43fe3b61ddfbc28886c2e66499970fd815ff1e668379c75340c9ceaa
+- key: ashby:bolna:2ceb7349-ccd0-46b8-957c-03321846cf59
+  title: IT & Compliance  Operations
+  company: Bolna
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 47e63eca688587d615b28bdcacaaa96e3c72f159be1d5252ae509e20b3dc14f8
+- key: ashby:bolna:f7cc2d1d-5fae-494e-9c5f-06404f82f43b
+  title: Product Engineer, Backend
+  company: Bolna
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: a0c1a113b81db7fdf7712a3f0acac9183002f46b63aca91737f33829cec78a93
+- key: ashby:bolna:dae9d4f0-fcef-478d-a774-86e80eb437ac
+  title: Product Engineer, Voice AI
+  company: Bolna
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 247f814b85092ce14257cc011996c8e3c034f3e2579502b46dbfa6bceab4e288
+- key: greenhouse:brex:8960878002
+  title: Field Marketing Coordinator, Upmarket
+  company: Brex
+  location: Remote
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 4db2c4cc5e998b44f0f3437585b5256146578c1acc643f55180b6fcca89122c9
+- key: ashby:bureau:a2b4133f-6974-4353-9fcd-476c8734dc48
+  title: Finance Associate
+  company: Bureau
+  location: Bangalore
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: b289b9f7921980e79415c52eb25e21d51b6022600bc014aab84fe4d11ed61139
+- key: smartrecruiters:cars24:743999664899164
+  title: Retail Associate
+  company: Cars24
+  location: Mumbai, MH, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 71db23d406bfa44216eb8c3aa21cd1846e1414605a68bb4bf27aa1f7a6c2f50d
+- key: ashby:clickhouse:8d7ef0a5-5a0a-4598-b39d-c4c0ac011547
+  title: Full Stack Software Engineer - Postgres
+  company: Clickhouse
+  location: United States / Canada / United Kingdom / Australia / The Netherlands / India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: f2a7e61036f7911a291c972ba4a099603430e374bbe396dd19f8ed2a65d3a899
+- key: ashby:clickhouse:68a6a77c-f289-474f-987c-42bea4faca40
+  title: Technical Account Manager Architect - India
+  company: Clickhouse
+  location: India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 726806668b00abf1e3e958dd4a7af6a703b29714656442ba4a6a9370b3f5445c
+- key: greenhouse:cloudflare:8043305
+  title: Forward Deployed Engineer, Professional Services
+  company: Cloudflare
+  location: Distributed
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 0b642cff8842ebf23db9cfc982a61cab7f6ec75ce54df4eea4b3171ee3828755
+- key: greenhouse:cloudflare:8043339
+  title: Forward Deployed Engineer, Professional Services
+  company: Cloudflare
+  location: Distributed
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 1a8b1e3410f4ee4250a6e075bbafb7e051b14dd149deb4b32fe5601354964a34
+- key: greenhouse:coinbase:7985187
+  title: Machine Learning Engineer
+  company: Coinbase
+  location: Remote - India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 9ae3107e03fddfbd3dd9710b2c1a9f6e4dcbf394bdbe6812906c6e4b298981df
+- key: ashby:composio:64bda86f-f25f-42f3-9d1a-b6ad3d736ca2
+  title: APM - integrations
+  company: Composio
+  location: Bangalore
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 1b74ab746b3b4cc057a84d84b059e14efc9915c1ce40dcba9fa5551cf495ab3a
+- key: lever:cred:913a6616-78c9-4ca3-8c92-67ddea8a80df
+  title: fraud analytics engineer
+  company: Cred
+  location: bengaluru
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 96707f806123ca6aaf91b68f8105367b30a8b78a021e0b372c11402da14e575b
+- key: lever:cred:70783f5e-1264-4149-b165-bd3b72854da8
+  title: product design
+  company: Cred
+  location: bengaluru
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 19fd6f9187f32e2f0255fa5b16160963627a922d30cd2353b8c55bf9f0de5608
+- key: greenhouse:databricks:8657549002
+  title: Solutions Architect (Genie)
+  company: Databricks
+  location: Bengaluru, India; Delhi, India; India; Mumbai, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 7ecce3141709666c48c6bbbaedcf16e9cecf4d0614af34d220940b0ff94105ae
+- key: greenhouse:devrev:5831999004
+  title: 'Solution Engineer : Delhi'
+  company: DevRev
+  location: India Remote
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 621f82592e2a768a4c79a068c16bc0fbb33d346c78c91202e028def2a491debd
+- key: greenhouse:devrev:6139498004
+  title: 'Solution Engineer : Mumbai'
+  company: DevRev
+  location: Mumbai, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: e95365f59eb44b99f1ecb50612f81f898aa1878b631671c640018fda31b4ee5d
+- key: greenhouse:druva:8857583002
+  title: Sales Engineer
+  company: Druva
+  location: Pune, Maharashtra, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 758c412cd75468a18c3bbceec4ab356c59fca22bf7e33c33b235babac7bd0396
+- key: greenhouse:elastic:7447426
+  title: Consulting Architect - Platform
+  company: Elastic
+  location: India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: d107c540aabc086af63fc2a843a83054653ebe5455d4f77a54a5371c9dbbcfdb
+- key: greenhouse:elastic:8263255
+  title: Marketing Coordinators, AMER (Fixed Term)
+  company: Elastic
+  location: Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: d90cc4498a048d7ee4328500973041d94af841354f828dcae32bb3884704eae5
+- key: greenhouse:elastic:8379881
+  title: Marketplace Deal Operations Specialist, EMEA
+  company: Elastic
+  location: Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: deal operations, non-engineering role
+  content_hash: 84a1f7171d54eacd41595316bf431f3fc75f2f9663b9b1080d83ca2dfd23b6d1
+- key: ashby:elevenlabs:9aca205e-b2bc-405b-85d6-3d2aadbe49b1
+  title: IT Engineer
+  company: Elevenlabs
+  location: Remote
+  grade: 1
+  by: claude-draft
+  reason: IT systems engineering; level not stated
+  content_hash: ffa8027e6e7457df3ab3a13a5d398c047633de69e977658e7e0716a2ea6e51df
+- key: ashby:ema:ca441c5a-9d87-4432-bdb6-250174b2eded
+  title: Customer Engagement Manager
+  company: Ema
+  location: India - Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 08763a81867244a492b96c13750b947c34c0dd6294a866ba2abfde38d7fa0b21
+- key: ashby:ema:6d5f59a2-68c0-49ea-b575-478f0ae3b75c
+  title: Site Reliability Engineer
+  company: Ema
+  location: India - Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: 'found by Stage 2b, asks 3+ years: LLM read: "3-5 years in DevOps, Infrastructure, or Deployment
+    Engineering roles"'
+  content_hash: 9ce6582015d3f5c8d7d5def73b5b5e6700f0d28fe5773a40cc3669dbc134bcd0
+- key: ashby:ema:5224df3c-9bef-406d-8b0c-381f2055c6c4
+  title: Solutions Engineer
+  company: Ema
+  location: India - Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: ac397251dec8b1d52866126a7d25036658c6ba8afbe3d7ba09bc487236bdd4fb
+- key: lever:fampay:b11c81ce-fe5c-4eb6-a3e1-d268dd3ad926
+  title: Product Manager
+  company: Fampay
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: cf9642529d7d566b7b112856eb6cda28b3669d04de5f4508c8f3a4cb2bedf6b8
+- key: lever:fi:3023da51-fe37-4ca6-8552-491e5b2a6bc8
+  title: Customer Experience Agent
+  company: Fi
+  location: Remote
+  grade: 0
+  by: claude-draft
+  reason: customer support agent, not engineering
+  content_hash: 935479999e5850c49a7d99374e498cb7fed4cddfac19314b2dfdcfbbea9e678b
+- key: greenhouse:figma:6223879004
+  title: Product Support Specialist (Bengaluru, India)
+  company: Figma
+  location: Bengaluru, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 8e001b013c94706f21c5acba38529b2dc90ba566eec39dae7197e9b7ae53c799
+- key: smartrecruiters:freshworks:744000164002890
+  title: Associate Advisory Account Manager (Enterprise)
+  company: Freshworks
+  location: Chennai, , India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: e90443bb16b0f2d8b04af9f72a2ad4cd7a38db403a999dc41ae0275601d7030d
+- key: greenhouse:gitlab:8940982002
+  title: Applied AI Engineer, Enterprise AI
+  company: GitLab
+  location: Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 7358b11ca1cfaed3071b248c7273be5d3b32f47c1d78ca480a3b978bfdc3d150
+- key: greenhouse:gitlab:8926443002
+  title: Customer Success Engineer, India
+  company: GitLab
+  location: Remote, India
+  grade: 1
+  by: claude-draft
+  reason: customer success engineer on DevSecOps; level not stated
+  content_hash: 37b84eb0cfc2ac2626f5f05fdc93ae6cdc1406fd4e837e1f71d327cae638dba3
+- key: greenhouse:gitlab:8890971002
+  title: Intermediate Backend Engineer , Security Factory
+  company: GitLab
+  location: Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 761053fa26a88f553eb8ddb857a7397883a344b105fb97584a2908a5b7b5f3aa
+- key: greenhouse:gitlab:8775507002
+  title: Intermediate Backend Engineer, India
+  company: GitLab
+  location: Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 1f110f23e508c0186890f0247d7a5ae27ce964b401027921e7dea82abdb1f82c
+- key: greenhouse:gitlab:8861748002
+  title: People Systems Engineer
+  company: GitLab
+  location: Bangalore, India; Remote, Poland
+  grade: 1
+  by: claude-draft
+  reason: IT/people systems integrations; level not stated, so at most a stretch
+  content_hash: e6ac1a8c0e6fd297ce641844e7f4682cc7673a63daf6a301d238f55e531e669b
+- key: greenhouse:gitlab:8956660002
+  title: Recruiter, R&D (APJ)
+  company: GitLab
+  location: Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 498bfa6abbd5f7d522d14e10bfa2890e911abcc417d832a4f0c746fd8cdcb965
+- key: greenhouse:gitlab:8916232002
+  title: 'Software Engineer, Delivery : Release'
+  company: GitLab
+  location: Bangalore, India
+  grade: 1
+  by: claude-draft
+  reason: backend + release infrastructure; level not stated, so at most a stretch
+  content_hash: 2f0d2eb0137a6a114e038d89960b2018bd1c51a93ae4b8f98d98a99fa0d1965f
+- key: greenhouse:gitlab:8887401002
+  title: Strategic Account Executive - India
+  company: GitLab
+  location: Remote, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: ae797506a8ad383e1c9648657ac126478b2f7855c1521958dfed40861982b430
+- key: greenhouse:groww:5000706101
+  title: Finance Content Creator
+  company: Groww
+  location: Bengaluru, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 442ce519e19beefd24e356b20e89ab5d0a407ef75f2a5434f64f04a94e078289
+- key: greenhouse:groww:4528370101
+  title: Relationship Manager
+  company: Groww
+  location: India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: e3d7cebbb66a699904f2b1a36f040d5a9e368b31c0f4d5b9223b50f8efee475a
+- key: greenhouse:hackerrank:6993983
+  title: Customer Experience Engineering
+  company: HackerRank Careers
+  location: Hybrid in Bangalore, India
+  grade: 1
+  by: claude-draft
+  reason: technical support engineering; level not stated
+  content_hash: 8ddfa60fde38f78621b38be0d8c9b9c5f87e8e9e4605d57379befa4c44d16825
+- key: greenhouse:hackerrank:8273522
+  title: Deep Learning Research Engineer
+  company: HackerRank Careers
+  location: Hybrid in Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: a8df50b23877b6da1b5b7014e09d3d48aca4163ea9b4b4c9ea36c5f84f651c23
+- key: greenhouse:hackerrank:7461142
+  title: Forward Deployed Engineer
+  company: HackerRank Careers
+  location: Hybrid in Bengaluru, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: d41f715ff92a7411c8a607624f357dd04e117678e87ec536dc2b98c83c6c1e1b
+- key: ashby:harvey:9b63e15d-2d43-4c4a-94be-75908e942ea7
+  title: Research Engineer, Infrastructure
+  company: Harvey
+  location: Remote
+  grade: 1
+  by: claude-draft
+  reason: 'training infrastructure: GPU-fleet gap; level not stated'
+  content_hash: 4ea497dda49e644fffcbe5f855fba664ae77e8445981047b3c5777066d738be1
+- key: smartrecruiters:ixigo:744000147845929
+  title: Executive - Business Development Operations (Hotels)
+  company: ixigo
+  location: Gurugram, , India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 7451569cd552eb03f4dfe693c083a9432dd6fe3f3c07f9aacfbf53693eb98a7f
+- key: smartrecruiters:ixigo:744000161786044
+  title: Product Manager
+  company: ixigo
+  location: New Delhi, DL, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: e2b96abff546d003a37184f45c3805dd7bd3690e84804f503da4224ffbfb2050
+- key: smartrecruiters:kredx:744000134951619
+  title: Corporate Sales - Trainee ( Freshers)
+  company: Kredx
+  location: Bengaluru, KA, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: acaaad11c60fa482cd9a5795390b1cd672287a73361eeb0536952b3b4616daf5
+- key: smartrecruiters:lendingkart:82097348
+  title: Backend Developer
+  company: Lendingkart
+  location: Bengaluru, , India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 9601cefd030eb6d2dd4e95893edeb5ed2a62e9bdf670c0d5517e3b16086fa34a
+- key: smartrecruiters:loophealth:743999733853025
+  title: Sales Business Development Specialist
+  company: Loop Health
+  location: Pune, MH, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 3a602a2ecfb646ce97579b202f8a74e1c8ff7397b92f7d3613f29feff36c3f68
+- key: lever:meesho:3ee032da-ddff-4eb3-8bf6-14818b935920
+  title: 'Assistant Manager HR : HRBP'
+  company: Meesho
+  location: Bangalore, Karnataka
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 91801909a33c441aa4d8497d89056f3d908e4265d51ecaecfc814d78303e4f4e
+- key: lever:meesho:6175b1de-5749-4a29-9016-5c387aee5e32
+  title: Graphic Designer
+  company: Meesho
+  location: Bangalore, Karnataka
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 22ccea0fbaebb6b8b2ac7f7afbec97902586e940053bc6903537781d040cd17c
+- key: lever:meesho:3826c751-3f51-4f36-8c75-d2d65f172214
+  title: Instructional Designer- ValMo Training
+  company: Meesho
+  location: Bangalore, Karnataka
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 99fbf8dafae9293c323f0e64f12b1cc054d7cfe6cee28a9fa723fb4bb9b959d1
+- key: lever:meesho:90bd9dc0-07c0-4461-8d02-4a562eb87004
+  title: Manager Partnership
+  company: Meesho
+  location: Bangalore, Karnataka
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 6c6eec072294165378d6bd3e31c658e57d92ee8042edef18564cc1c9ec2ab398
+- key: lever:meesho:73db1822-f3de-4f9f-a2b3-944ea0b03702
+  title: Software Engineer I - Backend  (Kirana Club)
+  company: Meesho
+  location: Bangalore, Karnataka
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: fd854283b278285f091f1640fd3ec68903306c333bf63f1becaeea1ee21fd712
+- key: lever:mindtickle:7bb05102-cc74-4b4e-b0cc-a3267a6e2af3
+  title: Program Manager
+  company: Mindtickle
+  location: Pune, Maharashtra
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 519152925acb82fa6596968ff801c2168f471296a99352d90ae9a77ad314f21e
+- key: lever:mindtickle:d62b36db-b088-48c7-a606-4ed458e30208
+  title: Security and Automation Engineer
+  company: Mindtickle
+  location: Pune, Maharashtra
+  grade: 1
+  by: claude-draft
+  reason: security automation engineering; level not stated, so at most a stretch
+  content_hash: 083dd073e469cdc11268781f23efad4a30c1bce14eef0b7492dfcfaefb5b4b0b
+- key: greenhouse:mongodb:7318558
+  title: Account Development Representative
+  company: MongoDB
+  location: Gurugram
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 285fdf38c5c1823878c3fa42fcfbf8731574c586b635b1a01722062b559c6698
+- key: greenhouse:mongodb:7318466
+  title: Account Development Representative
+  company: MongoDB
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 9f5f76a08d99fb37830379142ca59080c24ca259a8e69d03834d25753f5aaa13
+- key: greenhouse:mongodb:8094118
+  title: Real Estate Analyst
+  company: MongoDB
+  location: Bengaluru; Gurugram
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: ddf2483d883aba20107744baaf48704edfc567b41cf7e28ac14abb0d160c3410
+- key: greenhouse:mongodb:8381898
+  title: Talent Discovery Sourcer
+  company: MongoDB
+  location: Gurugram
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: d002d83ffda1ab0261faf7359a5bf3f78a647911674b83bc7c8311f8c78f6ad3
+- key: smartrecruiters:newtonschool:743999709158546
+  title: Relationship Manager
+  company: Newton School
+  location: Bengaluru, KA, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 13dfa8c5818ea183680f5aa2a99c9c478fda504757e198ca0f13c208b3f8a361
+- key: lever:nium:a60371e3-efd9-4a71-8dae-90d44187991a
+  title: Consultant - Payment Operations
+  company: Nium
+  location: Mumbai
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 5bd9fbccbbad049afda8d48986a1d586332c1a2e31785e40099da15a5af8bdf9
+- key: greenhouse:observeai:5409244008
+  title: Interaction Designer
+  company: Observe.AI
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: speech-analytics configuration, not infra
+  content_hash: 5ee37365d6f0ae4bb378ceca0de42fa15497050351a095346d5f35195ab6ebdd
+- key: greenhouse:okta:8354829
+  title: Benefits Operations Specialist
+  company: Okta
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: a55dfdabd1663603b86fdbfb488e9d24d18a1b17f2b39728ecf6271e35244cb6
+- key: greenhouse:okta:8323989
+  title: Payroll Accountant
+  company: Okta
+  location: Bengaluru, India
+  grade: 0
+  by: claude-draft
+  reason: payroll accounting
+  content_hash: 35c62dca38387fd906561ec7ce57e8ad0cd53a8fe36b2d3cdf4ea70f40c7f1f1
+- key: greenhouse:okta:8405211
+  title: People Operations Specialist (Payroll & Compensation )
+  company: Okta
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: cfa83e52701d0de7a2a5bfbb669ba95c7970084be84233ba1b7f53dd07db0255
+- key: ashby:openai:28cd6fe2-4096-426b-8b08-52a66458e2c6
+  title: Applied AI Architect
+  company: Openai
+  location: Delhi, India / Mumbai, India / Bangalore - Remote
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 3aeba61333febeef221450cab722950b8961b0e427a3fd1bdb7601c2469efa22
+- key: lever:paytm:9f059149-ed57-4539-9e06-0855096e7842
+  title: Campaign Management- User Growth
+  company: Paytm
+  location: Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: c8f4a49c302839d985eb0ac9c1469a9dcb381f4712ed333b15c4a37ca271d104
+- key: lever:paytm:271d28ce-e61c-4216-b7d4-adddd79eefa6
+  title: CST - Associate - Bill Payments CST
+  company: Paytm
+  location: Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: bb7dfaf65b12675339ffa903f2550a22fee1dcdce71d2ed1b0d4767f8c2a79a4
+- key: lever:paytm:715e52dd-0a51-4ff7-be68-855112e56b99
+  title: CST - Associate - Email CST
+  company: Paytm
+  location: Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 6d1b1492e2ad0785f8fc3cebaf67072d19868248cb42e63dbbb8d50450f8958e
+- key: lever:paytm:84ffd393-c82b-484c-9a88-9f9ddef1b720
+  title: CST - Associate - Social CST
+  company: Paytm
+  location: Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: a06c7cf552a5810a71932eba754667414266b2a100e9664cf9f05e4bb2091647
+- key: lever:paytm:cca996fb-c2b7-46a7-8280-c793670aa81f
+  title: Customer Support Associate
+  company: Paytm
+  location: Mumbai, Maharashtra
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: cf06e71e73ae37ad359d17edaece6d54237dd4282f28c42e034cc04283d77e54
+- key: lever:paytm:7e33e30e-af1e-4f21-ae0c-b91881731bb7
+  title: Forward Deployed Engineer
+  company: Paytm
+  location: Bangalore, Karnataka / Noida, Uttar Pradesh
+  grade: 1
+  by: claude-draft
+  reason: 'forward deployed: integrations and owning live deployments; level not stated'
+  content_hash: b2c45f90d1b038ae27554b5b0513f15f4277a185c7533b3613f8cd74bd82b5a9
+- key: lever:paytm:f9b0515d-3760-4bba-a564-74aa2b192668
+  title: Growth Management - Telco I Experience 2-4 Years
+  company: Paytm
+  location: Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 5fef455c96f4d2e407992eb13e6e351ad46fcb39a83484ce0666c9989dc92291
+- key: lever:paytm:8ef474ea-ea67-4cd4-bcd4-af702e493c52
+  title: Lending Operations & Partnerships - AM - Merchant Lending
+  company: Paytm
+  location: Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: aec8b30461f6ff3891f025970e65a9135a3514ae862491e8cdd5b943d91e73d9
+- key: lever:paytm:2a7f30b5-4a32-47a7-997c-27140eb06fb4
+  title: Lending Operations - AM - Merchant Lending
+  company: Paytm
+  location: Mumbai, Maharashtra / Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: b4d193c94676e6fc02629e5093ef204f60961084dba5e84f55546b119f7038ab
+- key: lever:paytm:7c3315bc-6f38-41da-a4f5-9fdeeea7cd12
+  title: Product Management - APM - Telco
+  company: Paytm
+  location: Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: a9cf9dc5fa61661d205d7e34ef60794bde367ad27ad71195b5f25266f17536e2
+- key: lever:paytm:a5224554-f92e-4b54-83a8-e8e9494e2e33
+  title: Project Coordinator - CSR - 6 months Contract
+  company: Paytm
+  location: Aligarh, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 0364303ba610c7309c5973b1f27afb58a682d081e69bcd5a74451f51d29c9b54
+- key: lever:paytm:021ee805-1a37-48a6-9a01-3e129ae03c3a
+  title: Sales/Services Associate - Health Insurance
+  company: Paytm
+  location: Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 83d33c8c020b3f81bbe590e0b668baa2caaf4e529639d2ad0cdde7ca2dea488f
+- key: lever:paytm:7261405f-4ba8-48b9-9e9d-6dc4e4c1d3be
+  title: SG Grade- HR Onboarding
+  company: Paytm
+  location: Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 02ca2e5974af2c69c2cc13bedd991c0e281d13bbb7597723c0a6fe4f7e2fa42c
+- key: lever:paytm:b671fa55-dccf-4f1f-acc4-10e78d74c8b4
+  title: Talent Acquisition Specialist - IT Recruitment
+  company: Paytm
+  location: Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: bdda62059cf443142217e9f5dd7d77eb6a25c2ae1e23d2d53c1aeddde13a8ead
+- key: lever:paytm:bd3569a5-cc0b-4bf5-9130-2f968da3140d
+  title: Talent Acquisition- Tech Hiring
+  company: Paytm
+  location: Noida, Uttar Pradesh
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: c401e91760338ea2c74ffa4ad49e0f54eb5920dd48cac9a910cecb553c51d801
+- key: lever:paytm:552ba2c8-ffb8-4342-8d8c-ca1903800a68
+  title: Tele caller - Associate
+  company: Paytm
+  location: Mumbai, Maharashtra
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 9bd83ea8d7242e995badaedec923711fe9e1367ebf421e3e1898a2e0915d15cd
+- key: ashby:posthog:db808740-242e-4a40-ad43-d41f26c049d7
+  title: Technical Support Engineer
+  company: Posthog
+  location: Remote
+  grade: 1
+  by: claude-draft
+  reason: technical support engineering; level not stated
+  content_hash: a3fb37a3a1435faaeeb7e413f9b0f13baf71b311192f7d74b16a862438117918
+- key: greenhouse:rubrik:8166514
+  title: ENG Project/ Program - Intern
+  company: Rubrik Job Board
+  location: Bangalore
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 351e52fc44fc17ba8c3d3e56d29de16bc1081fc84fe23512f20104c2fc85f1f7
+- key: greenhouse:rubrik:8410806
+  title: Order Fulfilment Specialist
+  company: Rubrik Job Board
+  location: Bangalore
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: a2e2be958095e1dff2fd28570d6eea9aa426caad56dcbd3c6b4f831d5f5deeac
+- key: greenhouse:rubrik:8305308
+  title: Payroll Industrial Trainee
+  company: Rubrik Job Board
+  location: Bangalore
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: e0c4314bb963b3f242172c67bea66bc5d637cfbc886dfbffe35b66e4fe9d58fb
+- key: greenhouse:rubrik:8133997
+  title: Renewal Sales Specialist
+  company: Rubrik Job Board
+  location: Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 3c727aa281e6a6e252ffa143edb252f9111e97a6cf41d1d420df4c64ec598f86
+- key: greenhouse:rubrik:8349847
+  title: Software Engineer
+  company: Rubrik Job Board
+  location: bangalore
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: d384197063c4806d22c769a27ead2595eb2d28ba234e6a80d2310c002a5367da
+- key: greenhouse:rubrik:8413157
+  title: Software Engineer (UI) - Winter Intern
+  company: Rubrik Job Board
+  location: Bangalore
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: ef8e8b2930d85e592bcf37a964f0bcb01697afebce29144315e4bbbd21d59574
+- key: greenhouse:rubrik:8327940
+  title: Software Engineer - Cloud Native Protection
+  company: Rubrik Job Board
+  location: 'Bangalore '
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 32790e7a9b8601820d7f319c51e0128e33046a58ad0cf209cf30d98b1c3996b4
+- key: greenhouse:rubrik:7956918
+  title: Software Engineer - IAM
+  company: Rubrik Job Board
+  location: Pune
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 99104c00a0b14d3a0b8b6306735888daa24f4d81f868183741a5b20c9d39c142
+- key: ashby:sarvam:9d8a0c6b-c391-46bf-960d-1b733f999863
+  title: Deployment Strategist I (DS-1)
+  company: Sarvam
+  location: Mumbai
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 43bf08e9343da434bec9a34fd2fd944ca849061034fb0d47a4c67a9bed7dad3c
+- key: ashby:sarvam:b2201b5e-1e96-497a-962c-bca1768f75fd
+  title: Embedded Infrastructure Engineer, Chanakya
+  company: Sarvam
+  location: Delhi
+  grade: 0
+  by: claude-draft
+  reason: 'found by Stage 2b, asks 4+ years: LLM read: "4–8 years in data infrastructure, data engineering,
+    platform engineering, or site reliability engineering"'
+  content_hash: 22c17cc2a7890301fbceb331e37fcbd23cc726c2e0953b0f84eb8c5da3c51af9
+- key: ashby:sarvam:dcd78674-dec4-4cd6-b0ba-fba2b835d06a
+  title: Field Marketing Manager
+  company: Sarvam
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 4ea0293e6144a53920ed3a685f6e9f6b5ffd5b1a5c2f25e77a4d06b584b98bed
+- key: ashby:sarvam:10a352d0-a65b-4599-8998-e09deef34349
+  title: Frontend Engineer, Chanakya
+  company: Sarvam
+  location: Delhi
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 2bc23cbb41839304489f5d6b9553339279cccda960fe55dda01f0a4ba304e045
+- key: ashby:sarvam:e1dd678f-6e25-48b4-82d8-a1a7d10a78d6
+  title: Infrastructure SRE - HPC
+  company: Sarvam
+  location: Bengaluru / Chennai
+  grade: 0
+  by: claude-draft
+  reason: 'found by Stage 2b, asks 5+ years: LLM read: "5+ years in infrastructure or site reliability
+    engineering, including 2+ years operating GPU clusters at scale.*"'
+  content_hash: 54cd57f2a13bac57c9f401253cde1976d2f682fcd2e4d4311415a27539546f7d
+- key: ashby:sarvam:e7f783e8-6378-4158-97d5-48a397a91698
+  title: ML Ops Engineer, Chanakya
+  company: Sarvam
+  location: Delhi
+  grade: 0
+  by: claude-draft
+  reason: 'found by Stage 2b, asks 3+ years: LLM read: "3–5 years in ML engineering or MLOps with at least
+    one production LLM or ML system in continuous operation"'
+  content_hash: fecdc486adb84faa32e5276c90520e2aa91b31e36e172aa722823ca2eceae375
+- key: ashby:sarvam:fcb15601-6440-41f7-aa79-b9992057a4b2
+  title: Platform Engineer - AI Infrastructure
+  company: Sarvam
+  location: Bengaluru / Chennai
+  grade: 0
+  by: claude-draft
+  reason: 'found by Stage 2b, asks 5+ years: LLM read: "5+ years building infrastructure or platform software"'
+  content_hash: 0a04ef7c662a5fe6e5bf16e1fb229c8262d0eb301a3c15115e5d28377b100f33
+- key: ashby:sarvam:0371342b-5cb8-487b-9310-4d0eb5b37f47
+  title: Software Engineer - Model API Platform
+  company: Sarvam
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 7f23f4933d95653cf1d993c783ae65c49553335063c794c3c8b275d1cd1b9295
+- key: ashby:sarvam:0632eb6b-e99c-4e31-9a6a-c3bd36fc8512
+  title: Solution Architect
+  company: Sarvam
+  location: Delhi / Mumbai
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 72699cd3a39675f5221c314a78cfc5a254ead1711cf0c459a3ca53eef4cd053e
+- key: ashby:sarvam:87d5a5af-ea7d-4b94-a0fa-81dc64e54907
+  title: Strategic Deployment Engineer, Chanakya
+  company: Sarvam
+  location: Delhi
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 8e948bdec790880c0caf86e83de06bbfc821591edbff904275fd33ca3645bb56
+- key: greenhouse:sigmoid:8675459002
+  title: BI Solution Architect
+  company: Sigmoid
+  location: Bengaluru, Karnataka, India
+  grade: 0
+  by: claude-draft
+  reason: BI architect, not infra; senior scope
+  content_hash: b67343cbbccc831923ff27cb963445f64b3b6e45e371854b26cc8e1d4ee5229b
+- key: greenhouse:sigmoid:8951153002
+  title: Data Scientist
+  company: Sigmoid
+  location: Bengaluru, Karnataka, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: b42adfcf133f8dd74c84a7bba0a0e0f92c100e5a3d9726a9dd553b1856ec5a6d
+- key: ashby:signoz:3b07b93a-aa97-4a4e-8b12-7c9c3273cf8c
+  title: Exceptional Engineer
+  company: Signoz
+  location: India
+  grade: 1
+  by: claude-draft
+  reason: general engineering at an observability company; level not stated, wants proven engineers
+  content_hash: 35df0a70aae71228a516b6de64d5592aaf4768742a8f38b58c0b66b9a0fa74ce
+- key: ashby:smallest:f0879803-4119-4278-bcfc-4f0b25df943b
+  title: Software Engineer - Systems and Reliablity
+  company: Smallest
+  location: Bengaluru
+  grade: 1
+  by: claude-draft
+  reason: systems and reliability ownership; level not stated, so at most a stretch
+  content_hash: 62581672122078bd44a73cba2ee6020ad73db20f055041cd2e5633b9ca707682
+- key: greenhouse:stripe:8104748
+  title: Credit Risk Operations Associate
+  company: Stripe
+  location: 'Bangalore '
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: b4bd6329677de9d3220f34494c402b338fe8eaf2cd7cb8ad222154601d6c87e1
+- key: greenhouse:stripe:8324207
+  title: Processing Cost Analyst
+  company: Stripe
+  location: IN-Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 27fdc5ede2d51c4b8011b215f23a489e069c67d6209488f24587dd554cdeaaae
+- key: greenhouse:stripe:7962437
+  title: Social Media, Customer Support Associate
+  company: Stripe
+  location: Bengaluru
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 5c43987a4bd7051d586b49682e66ec2336af3fb0d2a23d2635e9ac53cdcacfd0
+- key: ashby:supabase:3b5d54ca-741b-45ac-bd3f-31605a0d3541
+  title: AI Platform Engineer
+  company: Supabase
+  location: Remote, Global
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 529356f3a5cbe45267ade2d443847170c2a30a5b0be174533cd6d5ef428f382a
+- key: ashby:supabase:8999613e-cbca-4a00-9516-09681a46749e
+  title: Billing Support Specialist
+  company: Supabase
+  location: Remote, Global
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 0293609bb98e26fd306c87e69e797d8632f54f1829829743c90c6332bc8abc2f
+- key: ashby:supabase:6f7656fc-9983-48be-bbd3-8b40e0e3027a
+  title: Container Engineer
+  company: Supabase
+  location: Remote, Global
+  grade: 0
+  by: claude-draft
+  reason: 'found by Stage 2b, asks 5+ years: LLM read: "Have 5+ years in platform engineering, container/Kubernetes
+    platform operations, SRE, or production infrastructure"'
+  content_hash: 31a28ad7440311b287fa479b27fccb3fc698f1756e0be018c200b42adfdab8a5
+- key: ashby:supabase:73ddf93b-fe0c-455d-ba27-cdde0d3fb94f
+  title: FinOps Data Engineer
+  company: Supabase
+  location: Remote, Global
+  grade: 1
+  by: claude-draft
+  reason: FinOps on AWS/GCP; level not stated, so at most a stretch
+  content_hash: 663b166461a157431371a130a5d02d18ec829e08d521db7831940013352b4f53
+- key: ashby:supabase:fab1525f-3d89-4d1c-9094-84d21647415e
+  title: FinOps Engineer
+  company: Supabase
+  location: Remote, Global
+  grade: 1
+  by: claude-draft
+  reason: FinOps on AWS/GCP; level not stated, so at most a stretch
+  content_hash: ebcda32e580d4a871e1b2b4c970518a1380ac2e7e572a336ed647291225d749e
+- key: ashby:supabase:f035bda1-b5d3-4c5b-8736-b9c335fe1c3b
+  title: Multigres Deployment Engineer
+  company: Supabase
+  location: Remote, Global
+  grade: 1
+  by: claude-draft
+  reason: Kubernetes operator and cloud deployment; level not stated, so at most a stretch
+  content_hash: 94886766be2f4a46e415abf5f0e9c818eeea1dc817f6ced2e029e4e32ab9f6e8
+- key: ashby:supabase:2e718684-4f75-4a99-8d6b-3b6bd44e4228
+  title: Multigres Engineer
+  company: Supabase
+  location: Remote, Global
+  grade: 0
+  by: claude-draft
+  reason: distributed-database internals, deep expertise required
+  content_hash: 2b61d48e82ef6752c9a4822d960e256eea76f333bee6a6299d6073d99c03cfa5
+- key: ashby:supabase:98ef6a11-9898-4960-9931-1264285849f3
+  title: Performance Engineer - Performance Analysis & Tuning
+  company: Supabase
+  location: Remote, Global
+  grade: 0
+  by: claude-draft
+  reason: asks for experienced performance engineers
+  content_hash: f002561272996ce40df6ada30baa36475c6dc09fac17a1b3cefbd52f14b4996c
+- key: ashby:supabase:4eb14408-51e6-4c58-812a-3782d5c0b045
+  title: Platform Engineer - Compute Capacity
+  company: Supabase
+  location: Remote, Global
+  grade: 0
+  by: claude-draft
+  reason: 'found by Stage 2b, asks 5+ years: LLM read: "Have 5+ years across infrastructure engineering,
+    SRE, platform, or capacity engineering, ideally at SaaS or cloud infrastructure scale"'
+  content_hash: 2f3a4dcbc1b11b16665e90e7e1e49a9d3f82d1db3c6db04489d7cad1e6d02843
+- key: ashby:supabase:62ad3b86-3a18-435a-ab29-dc62b77154e5
+  title: Product Security Engineer
+  company: Supabase
+  location: Remote, Global
+  grade: 1
+  by: claude-draft
+  reason: 'security engineering: adjacent; level not stated'
+  content_hash: 8c260649e301c5b02ebe9d3ad894726ec728fae9ee744b6d5377fb32d786544b
+- key: ashby:supabase:f6035bf8-4f44-4425-9944-d5509a3c8652
+  title: Release Engineer
+  company: Supabase
+  location: Remote, Global
+  grade: 1
+  by: claude-draft
+  reason: release engineering / SRE; level not stated, so at most a stretch
+  content_hash: 978b7f5c7e2c10941de4864ed82533b40040e79ec9b58881d513dc5d5ae6ea5d
+- key: ashby:supabase:b65287c7-2071-4bc6-8717-58c090e2a372
+  title: SDK Engineer - Python
+  company: Supabase
+  location: Remote, Global
+  grade: 0
+  by: claude-draft
+  reason: Python SDK work, not ops
+  content_hash: 53f3af117a8f506542b2318eddfee45bfa883ad432d72f9ef2ad757a29da2085
+- key: ashby:supabase:7c5eb3fc-1087-4c1c-b3a2-a19fe01dd259
+  title: Software Engineer - Turso
+  company: Supabase
+  location: Remote, Global
+  grade: 0
+  by: claude-draft
+  reason: database-core engineering, not ops
+  content_hash: f9a423cdb4767bb659a32324b5a3eac486bb0911e3a1e795bb610e55b144925a
+- key: smartrecruiters:swiggy:6000000001599300
+  title: Account Manager
+  company: SWIGGY
+  location: Mumbai, MH, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 3ac1be4fe8b0b60fffbb1f46be09a45caa66886d5f5a72b5393392e7501c21c3
+- key: smartrecruiters:swiggy:6000000001500607
+  title: Captain 2
+  company: SWIGGY
+  location: Bengaluru, KA, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 1bee3d17704a54d5efb47cbc02d76cf074fad4494a8455c6bb2f46267ba705b6
+- key: smartrecruiters:swiggy:6000000001326430
+  title: Captain 2
+  company: SWIGGY
+  location: Bengaluru, KA, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 155677bbb8f76ba70fe6cc5717419549a379413b524add6594d2506246845281
+- key: smartrecruiters:swiggy:6000000001576834
+  title: Executive - Graphic Designer
+  company: SWIGGY
+  location: Mumbai, MH, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: d97c71fad911ee13d4de2554e8d370ede19b73ec4c1204b09c5c87b07e4b01ba
+- key: smartrecruiters:swiggy:6000000001490788
+  title: Fleet Manager
+  company: SWIGGY
+  location: Pune, MH, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: c04da720f9671464a23ef45f92f07f8f1e3d329755bda5d8e37aadbbae61fd87
+- key: smartrecruiters:swiggy:6000000001607046
+  title: Growth Manager I
+  company: SWIGGY
+  location: Ranchi, JH, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 6901bf96ea62c95bf806631a4cf9e0b376de414cd73d66d32c90eb560bd57fea
+- key: smartrecruiters:swiggy:6000000001606951
+  title: Growth Manager I
+  company: SWIGGY
+  location: Kolkata, WB, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: bd72e9af7e981d94b726bd912e6530479856a6d683476449b296fa075e845a6c
+- key: smartrecruiters:swiggy:6000000001606872
+  title: Growth Manager I
+  company: SWIGGY
+  location: Pune, MH, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 6579cff12cc7d543f13ec990b3bb1bf16dcb01dc895a9baa45fe9a419aa0f0a4
+- key: smartrecruiters:swiggy:6000000001603297
+  title: Growth Manager I
+  company: SWIGGY
+  location: Kolkata, WB, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: bd72e9af7e981d94b726bd912e6530479856a6d683476449b296fa075e845a6c
+- key: smartrecruiters:swiggy:6000000001602838
+  title: Growth Manager I
+  company: SWIGGY
+  location: Chennai, TN, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 77ef170be4cbed813d9a706988bd94bc8d6e543c9c85daaf5027bb06b6ef0722
+- key: smartrecruiters:swiggy:6000000001599146
+  title: Growth Manager I
+  company: SWIGGY
+  location: Bardhaman, WB, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: a767d0b9b72e019a92f666130dd77bfb268d472fea1d30c7cbbb03075c5e317b
+- key: smartrecruiters:swiggy:6000000001589001
+  title: Growth Manager I
+  company: SWIGGY
+  location: Visakhapatnam, AP, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 932deda9257058cc83cbc01ea9c04674e6c89829a3041f1efe6c590dcb29db94
+- key: smartrecruiters:swiggy:6000000001580142
+  title: Growth Manager I
+  company: SWIGGY
+  location: Sangli Miraj Kupwad, MH, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: cbcd33207ff04116e3ee7e01cd86a129224627189e8a6ee4257a89c2a6b2d0f5
+- key: smartrecruiters:swiggy:6000000001576652
+  title: Growth Manager I
+  company: SWIGGY
+  location: Ambur, TN, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 02a80b0d5973e09e46a57b6321f448a25648b53300f691f7523be9c88e1aeb0b
+- key: smartrecruiters:swiggy:6000000001569918
+  title: Growth Manager I
+  company: SWIGGY
+  location: Deogarh, JH, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 06fe9095465bfbbf5b31e0d0c873b7d261c14b319cf3e6b974898b37027edb52
+- key: smartrecruiters:swiggy:6000000001442186
+  title: Key Account Manager
+  company: SWIGGY
+  location: Chennai, TN, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 943f8583f7a9085af74521d36d574b7ab98995b4d01034d2b6da57a0021f9cc9
+- key: smartrecruiters:swiggy:6000000001467966
+  title: Key Account Manager
+  company: SWIGGY
+  location: Chennai, TN, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 943f8583f7a9085af74521d36d574b7ab98995b4d01034d2b6da57a0021f9cc9
+- key: smartrecruiters:swiggy:6000000001607109
+  title: Key Account Manager
+  company: SWIGGY
+  location: Bengaluru, KA, India
+  grade: 0
+  by: claude-draft
+  reason: field sales, non-engineering role
+  content_hash: 45d6ae2bca5ac4e971e51f9f1055ac441f0a0df3037a4ec777121b39a81d8fc3
+- key: smartrecruiters:swiggy:6000000001607030
+  title: Key Account Manager
+  company: SWIGGY
+  location: Bengaluru, KA, India
+  grade: 0
+  by: claude-draft
+  reason: field sales, non-engineering role
+  content_hash: 45d6ae2bca5ac4e971e51f9f1055ac441f0a0df3037a4ec777121b39a81d8fc3
+- key: smartrecruiters:swiggy:6000000001537829
+  title: Key Account Manager
+  company: SWIGGY
+  location: Bengaluru, KA, India
+  grade: 0
+  by: claude-draft
+  reason: field sales, non-engineering role
+  content_hash: 45d6ae2bca5ac4e971e51f9f1055ac441f0a0df3037a4ec777121b39a81d8fc3
+- key: smartrecruiters:swiggy:6000000001420505
+  title: Key Account Manager I
+  company: SWIGGY
+  location: Kolkata, WB, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 7653acc96ee15c75b243a39ce84f6212d03f23a257d0319147397542805ec523
+- key: smartrecruiters:swiggy:6000000001519000
+  title: Sales Manager
+  company: SWIGGY
+  location: Hyderabad, TS, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: a4a7bd021edcd8b2b468269db8f38eeb110825377e160cc4b2f3344b5610a06c
+- key: smartrecruiters:swiggy:6000000001518995
+  title: Sales Manager
+  company: SWIGGY
+  location: Tiruppur, TN, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 5152f5b5060f505c2d4e7c05d58cc60d0a3f7393a502b4162cada64c929032da
+- key: smartrecruiters:swiggy:6000000001442163
+  title: Sales Manager
+  company: SWIGGY
+  location: Tiruchirappalli, TN, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 9e2ee78e51a1759e7236cb70599bf03c0439170f591c09bd77c6d2a9d84da87e
+- key: smartrecruiters:swiggy:6000000001442045
+  title: Sales Manager
+  company: SWIGGY
+  location: Nagpur, MH, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 22b274289931642c0c6ba9567f870bd9d44faea35e6a586a8e12021c2c32e5ed
+- key: smartrecruiters:swiggy:6000000001422886
+  title: Sales Manager
+  company: SWIGGY
+  location: Nagercoil, TN, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: e7e6dd0852491685cc43d1b14b8643217aa0a451a707be36cab711e36b035237
+- key: smartrecruiters:swiggy:6000000001537358
+  title: Sales Manager
+  company: SWIGGY
+  location: Bengaluru, KA, India
+  grade: 0
+  by: claude-draft
+  reason: field sales, non-engineering role
+  content_hash: fd2fe3a5eb59e87e3b7eadb95168af2c961020ab337a7f902ef8c97f1f33087b
+- key: smartrecruiters:swiggy:6000000001404010
+  title: Sales Manager
+  company: SWIGGY
+  location: Chennai, TN, India
+  grade: 0
+  by: claude-draft
+  reason: field sales, non-engineering role
+  content_hash: da2b0a40e41b2d2154336620510c35591f37b8a14e1af97e5ee5cfaa9ca8f8c8
+- key: smartrecruiters:swiggy:6000000001403982
+  title: Sales Manager
+  company: SWIGGY
+  location: Ahmedabad, GJ, India
+  grade: 0
+  by: claude-draft
+  reason: field sales, non-engineering role
+  content_hash: 6cc8a21a69ded86595ec655bd7ef5bf85d48d922f23001f50493fbb4165c93cc
+- key: smartrecruiters:swiggy:6000000001357567
+  title: Sales Manager
+  company: SWIGGY
+  location: Hyderabad, TS, India
+  grade: 0
+  by: claude-draft
+  reason: field sales, non-engineering role
+  content_hash: a68f204cb3dc6c3a436e32adc3cb1f2d03154b68d6e06e1eef48e484b054c7b0
+- key: smartrecruiters:swiggy:6000000001300211
+  title: Sales Manager
+  company: SWIGGY
+  location: Ahmedabad, GJ, India
+  grade: 0
+  by: claude-draft
+  reason: field sales, non-engineering role
+  content_hash: 6cc8a21a69ded86595ec655bd7ef5bf85d48d922f23001f50493fbb4165c93cc
+- key: smartrecruiters:swiggy:6000000001295601
+  title: Sales Manager
+  company: SWIGGY
+  location: Chennai, TN, India
+  grade: 0
+  by: claude-draft
+  reason: field sales, non-engineering role
+  content_hash: da2b0a40e41b2d2154336620510c35591f37b8a14e1af97e5ee5cfaa9ca8f8c8
+- key: smartrecruiters:swiggy:6000000001495795
+  title: Sales Manager I
+  company: SWIGGY
+  location: Kota, RJ, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 9ee762941b91b32a5b981547ba0454393106798cb4a447f1586e4a2769f7df3f
+- key: smartrecruiters:swiggy:6000000001495757
+  title: Sales Manager I
+  company: SWIGGY
+  location: Kurukshetra, HR, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 64d1de2f942943e4dab8f2b753a5b487ffae375db5a68ec67be98421afdcab5d
+- key: smartrecruiters:swiggy:6000000001420809
+  title: Sales Manager I
+  company: SWIGGY
+  location: Sikar, RJ, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: b76eea4cd7aab38b75f0682cb45be2b14fba2f8af656e5c37ade0f4adfedc22a
+- key: smartrecruiters:swiggy:6000000001420766
+  title: Sales Manager I
+  company: SWIGGY
+  location: Haryana, UP, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 6671cc29843a11cedd5f307c4bd2b1f88b6b1136308d219657db99f8217a8e37
+- key: smartrecruiters:swiggy:6000000001420701
+  title: Sales Manager I
+  company: SWIGGY
+  location: Panipat, HR, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: c41d738246652751c3b513535b1928d219d7253d210ad6d409d63fd71ae5e36d
+- key: smartrecruiters:swiggy:6000000001420481
+  title: Sales Manager I
+  company: SWIGGY
+  location: Hisar, HR, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 9c5ceda86f223bc12c8e4085f5e25d99ec31fb651f1ccec2e82cc387cf50a47a
+- key: smartrecruiters:swiggy:6000000001530539
+  title: Sales Manager I
+  company: SWIGGY
+  location: Mumbai, MH, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 333a02d798d279aa4c91d70fa898da320d06c196db66f8530bf9a894b3509e24
+- key: smartrecruiters:swiggy:6000000001404445
+  title: Sales Manager I
+  company: SWIGGY
+  location: Mumbai, MH, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: d1b2d8150ed2958c76113863d9a4f447e1935f507c2a08f5c540d3623d6a383d
+- key: smartrecruiters:swiggy:6000000001390273
+  title: Sales Manager I
+  company: SWIGGY
+  location: Hazaribagh, JH, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: e570eebff806d78b3520700f0709c45fbf58a4ba0817a2ae5e5b11d7c0e39ffd
+- key: smartrecruiters:swiggy:6000000001407554
+  title: Sales Manager I
+  company: SWIGGY
+  location: Madanapalle, AP, India
+  grade: 0
+  by: claude-draft
+  reason: field sales, non-engineering role
+  content_hash: 0f383b9cd4eaf974ab051df23e0ec77f830f71524d34fcbe1cc5f171057e1464
+- key: ashby:tekion:cd8838fa-eb7c-4098-b2b8-572186877f7e
+  title: Network Operation Engineering  I
+  company: Tekion
+  location: Bangalore HQ / Chennai Regional Office
+  grade: 2
+  by: claude-draft
+  reason: 'network operations engineer I: monitoring and incident response, 2 years asked'
+  content_hash: c965392316c94a668dd3193fec334490b50296967e631fe94f25e7a70aa11534
+- key: greenhouse:togetherai:5180155007
+  title: AI Infrastructure System Engineer
+  company: Together AI
+  location: Bangalore, India
+  grade: 0
+  by: claude-draft
+  reason: 'found by Stage 2b, asks 3+ years: LLM read: "3+ years building distributed systems, infrastructure
+    platforms, or large-scale backend software."'
+  content_hash: 98803a8b82052f1061350f8cb27ee3510dd84d228dffc3ce7f33f0f6fabf47a1
+- key: greenhouse:twilio:8261279
+  title: Onboarding Operations Specialist 1
+  company: Twilio
+  location: Remote - India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 63eeed7e1c502a46edecea95aa123ce4f31fb1fc07a5f1a7bd0aeaef8bdb6759
+- key: greenhouse:twilio:8213730
+  title: Personalized Support Engineer
+  company: Twilio
+  location: Remote - India
+  grade: 1
+  by: claude-draft
+  reason: technical support engineering, asks 2 years
+  content_hash: e4ebeeecfaf11537560437187756a97368aafa320add8c5f7b7963d07d72351b
+- key: greenhouse:twilio:8346263
+  title: Phone Number specialist 1
+  company: Twilio
+  location: Remote - India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: f1f43b3165348d30ce39a1e7560d0cea28c9bff105136ce94a2e380058b3edd6
+- key: greenhouse:twilio:8334053
+  title: Phone Number specialist 1
+  company: Twilio
+  location: Remote - India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: f1f43b3165348d30ce39a1e7560d0cea28c9bff105136ce94a2e380058b3edd6
+- key: smartrecruiters:unacademy:743999710952745
+  title: Business Development Executive
+  company: Unacademy
+  location: Bengaluru, KA, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: c2bf607afcf8d1bbb127c645778c49046c91c0af5fd78009eca99bc14cf333bb
+- key: smartrecruiters:vegrow:743999774784280
+  title: Bills Payable Treasury
+  company: Vegrow
+  location: Bengaluru, KA, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: cf71fa5d8794fea3dc8ddef5ef39a48e03a4aaaf209fe1575cb6e22352b58423
+- key: smartrecruiters:vegrow:743999771760961
+  title: Call Center - Team Leader
+  company: Vegrow
+  location: Bengaluru, KA, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 3de7b73e3331d549365021a55ebbbf555615956af6e3b38d900406f5b044aeb4
+- key: smartrecruiters:vegrow:743999771759026
+  title: Junior Agronomist - Maharashtra
+  company: Vegrow
+  location: Bengaluru, KA, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 0e5cbacc1009f7275da67410f0c7a39d4ac5db769b5ded348600f8b648bb3755
+- key: smartrecruiters:vegrow:743999771757237
+  title: Logistics Coordinator
+  company: Vegrow
+  location: Bengaluru, KA, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 0cfdf6fa58f7976d67234338999444f824cf8f51a90eedaa58ef314958cb6bcc
+- key: smartrecruiters:vegrow:743999782131629
+  title: Product Coordinator
+  company: Vegrow
+  location: Bengaluru, KA, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 5b60876bec262d64cbb2f6be3f8123790d86f5de8b00770c48806172182050db
+- key: greenhouse:zenoti:8045789003
+  title: Sales Operations Analyst
+  company: Zenoti
+  location: Hyderabad, Telangana, India
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 982006cea9a471fbe62850fe344a7ed4fea482b4f11045ce299bf75161bd5a7b
+- key: lever:zeta:4a278744-a77e-4c34-91e5-6247ec99fe11
+  title: Personal Assistant
+  company: Zeta
+  location: Mumbai
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 426a627296566fdb8bbdde8e0c2f6beeb823f20d759753dcc43532e588ab2c6e
+- key: lever:zeta:b099e4fe-87cf-44ad-89b6-21edfe60958b
+  title: Specialist Total Rewards
+  company: Zeta
+  location: Bangalore - DD
+  grade: 0
+  by: claude-draft
+  reason: not an infrastructure / ops engineering role at their level
+  content_hash: 77a72ca987f1585ee49dff660821d2ede082340357ddc00b80d1a708e50a463a

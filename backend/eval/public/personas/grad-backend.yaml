@@ -1,0 +1,30 @@
+# MADE-UP persona (not a real person).
+id: grad-backend
+
+query: >-
+  entry-level backend software engineer job in India or remote: Java, Spring Boot,
+  Python, REST APIs, databases, microservices
+
+dealbreakers:
+  levels: [entry]
+  locations: [India, Remote]
+
+relevance_guide: |
+  2 = good fit: an entry-level (0-2 years) software engineer role that is backend or
+      backend-leaning full stack, in India or remote. Language need not be Java if the
+      role is general backend (Python, Go, Node are learnable).
+  1 = stretch: adjacent engineering (frontend-only, mobile, DevOps/SRE, data engineering,
+      QA automation, forward-deployed / solutions engineering that is mostly coding)
+      or a real gap (deep systems / C++ / distributed databases).
+  0 = not for them: internships (already graduated), roles needing 3+ years,
+      non-engineering roles, or a location they can't work from.
+  A full-time role whose level is not stated (no level word, no years) is at most 1.
+
+resume: |
+  B.Tech Computer Science and Engineering, 2026, a state engineering college in Nagpur. CGPA 7.9.
+  Internship: backend intern at a payments startup (6 months). Built REST APIs in Java Spring Boot
+  for merchant onboarding; wrote MySQL migrations; added Redis caching that cut p95 latency 40%.
+  Project: URL shortener in Go with Postgres and rate limiting, deployed on a $5 VPS.
+  Project: college event-registration backend in Python FastAPI, 2,000 registrations.
+  Skills: Java, Spring Boot, Python, FastAPI, Go (basic), SQL, MySQL, Postgres, Redis, Docker,
+  Git, Linux, data structures and algorithms (400+ LeetCode problems).

@@ -1,0 +1,18 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "sieve-api",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": ["run", "--directory", "backend", "uvicorn", "sieve.api:app", "--port", "8000"],
+      "env": { "DATABASE_URL": "", "PYTHONIOENCODING": "utf-8" },
+      "port": 8000
+    },
+    {
+      "name": "sieve-web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "frontend", "run", "dev", "--", "--port", "3001"],
+      "port": 3001
+    }
+  ]
+}

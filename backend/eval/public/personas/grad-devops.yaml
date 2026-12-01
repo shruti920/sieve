@@ -1,0 +1,27 @@
+# MADE-UP persona (not a real person).
+id: grad-devops
+
+query: >-
+  junior DevOps, SRE or cloud infrastructure engineer job in India or remote:
+  Linux, AWS, Kubernetes, Terraform, CI/CD
+
+dealbreakers:
+  levels: [entry]
+  locations: [India, Remote]
+
+relevance_guide: |
+  2 = good fit: an entry-level (0-2 years) DevOps, SRE, platform, cloud or
+      infrastructure engineer role in India or remote.
+  1 = stretch: adjacent (backend with heavy ops ownership, security automation,
+      technical support engineering, IT systems) or a real gap (GPU fleets, kernel work).
+  0 = not for them: internships (already graduated), roles needing 3+ years,
+      non-engineering roles, or a location they can't work from.
+  A full-time role whose level is not stated (no level word, no years) is at most 1.
+
+resume: |
+  B.E. Information Technology, 2025, Pune. 1 year as associate cloud engineer at an IT services
+  company: maintained AWS (EC2, S3, RDS, IAM) for 3 client accounts, wrote Terraform modules,
+  moved Jenkins pipelines to GitHub Actions.
+  Project: home-lab Kubernetes cluster (k3s) on 3 Raspberry Pis with Prometheus and Grafana.
+  Certifications: AWS Solutions Architect Associate, CKA (in progress).
+  Skills: Linux, Bash, Python, AWS, Terraform, Docker, Kubernetes, Helm, GitHub Actions, Nginx.
