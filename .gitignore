@@ -26,6 +26,8 @@ node_modules/
 Thumbs.db
 
 # personal application notes (not part of the project)
+# Ignore the docs/private folder, which contains personal notes and private documentation.
+docs/
 docs/private/
 
 # evaluation data about real people (personas built from real resumes, their labels, reports)
