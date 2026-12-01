@@ -34,9 +34,6 @@ uv run python -m sieve eval run --rerank                  # ... plus the LLM rer
 uv run python -m sieve eval agent                         # scripted conversations with checks
 uv run pytest -q
 ```
-Web app: run the API (`uv run uvicorn sieve.api:app --port 8000` in `backend`), then `npm install` and `npm run dev -- --port 3001` in `frontend`, and open http://localhost:3001.
+Web app: run the API (`uv run uvicorn sieve.api:app --port 8000` in `backend`), then `npm install` and `npm run dev -- --port 3001` in `frontend`, and open http://localhost:3000.
 LLM steps need a free key: copy `.env.example` to `.env` and set `GEMINI_API_KEY` and/or `GROQ_API_KEY`.
 To use Supabase instead of the local database, set `DATABASE_URL` there and run `uv run python -m sieve copy-db` once.
-
-## Docs
-- [docs/JOURNAL.md](docs/JOURNAL.md): every design decision, and why.
