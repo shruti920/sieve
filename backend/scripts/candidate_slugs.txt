@@ -1,0 +1,53 @@
+# Company slugs to try on every supported job board. One per line or space-separated.
+# Wrong guesses are harmless: discover_boards.py keeps only the ones that answer.
+
+# --- global companies (first round)
+razorpay groww phonepe cred dreamplus meesho zepto swiggy zomato flipkart paytm upstox
+zerodha sharechat mohalla urbancompany nykaa lenskart olaelectric freshworks postman
+browserstack chargebee druva hasura atlan setu juspay slice jupiter fi smallcase khatabook
+okcredit unacademy vedantu physicswallah cars24 spinny acko policybazaar inmobi glance
+rapido blinkit dailyhunt practo pharmeasy licious delhivery shiprocket rebelfoods
+innovaccer mindtickle darwinbox leadsquared whatfix moengage clevertap webengage sprinklr
+gupshup haptik yellowai uniphore sarvam krutrim observeai ultrahuman curefit coindcx
+coinswitch rupeek niyo perfios m2p zeta tartan simplismart composio quizizz wingify apna
+instahyre cutshort unstop peerlist toplyne rocketlane plum sprinto scrut spyne scaler
+bharatpe jar fampay kreditbee navi mpl dream11 games24x7 winzo zupee headout zeptonow
+hackerrank hackerearth turing gojek grab sarvamai kissflow zluri getsimpl
+stripe databricks rubrik nutanix atlassian confluent gitlab cloudflare mongodb elastic
+hashicorp twilio okta airbnb uber coinbase robinhood figma notion linear ramp rippling
+deel remote vercel supabase posthog retool openai anthropic perplexity cohere mistral
+huggingface scaleai glean harvey sierra decagon replit anysphere zapier canva grammarly
+discord dropbox pinterest reddit lyft doordash instacart plaid brex mercury chime gusto
+samsara verkada flexport wise revolut klarna intercom miro elevenlabs runway pinecone
+weaviate qdrant langchain llamaindex modal togetherai fireworksai baseten clickhouse
+neon temporal sentry grafanalabs airtable asana webflow algolia contentful
+mixpanel amplitude segment branch cleartax clear jumbotail moglix ofbusiness
+
+# --- Indian startups (second round)
+indmoney kuvera scripbox junio uni onecard freo kredx decentro signzy idfy hyperverge
+bureau karza lentra cashfree pinelabs instamojo payu easebuzz mswipe lazypay simpl
+zestmoney moneyview stashfin lendingkart indifi flexiloans oxyzo udaan dealshare citymall
+apnamart dunzo bigbasket countrydelight freshtohome eatsure magicpin nobroker housing
+stanza zolo oyo oyorooms treebo fabhotels ixigo makemytrip cleartrip easemytrip redbus
+yulu bounce blusmart atherenergy ola porter shadowfax ecomexpress xpressbees loadshare
+blackbuck cardekho droom godigit onsurity loophealth pristyncare tata1mg medibuddy
+healthifyme cultfit healthians qureai sigtuple tricog byjus upgrad simplilearn eruditus
+toppr leverageedu classplus teachmint testbook adda247 doubtnut cuemath brightchamps
+planetspark newtonschool masaischool almabetter airtribe growthschool kraftshala
+internshala naukri workindia hirect iimjobs hirist zoho appsmith tooljet supertokens
+hoppscotch signoz middleware last9 devrev spendflo keka greythr netcore verloop exotel
+ozonetel kaleyra gnani madstreetden fractal fractalanalytics tigeranalytics latentview
+sigmoid quantiphi tredence verse kukufm pocketfm stage hotstar zee5 nazara junglee
+gameskraft a23 mintoak ninjacart dehaat agrostar bijak waycool cropin boat honasa
+sugarcosmetics purplle bewakoof snitch thesouledstore firstcry zivame myntra shopsy
+bluestone caratlane pepperfry urbanladder livspace homelane designcafe infra-market
+zetwerk bizongo vegrow vyapar mybillbook quicko dhan sensibull neysa e2enetworks zuddl
+airmeet hubilo goldcast invideo pixis murf smallest smallestai bolna convin skit
+capillary capillarytech unbxd icertis eightfold amagi zoomcar lambdatest testsigma
+dukaan shopflo gokwik plural nium airwallex lightspeed elevation blume accel
+sprinto nurix gan rephrase leena leenaai ema emaai observe bitespeed klub velocity
+getvelocity recko recur jiraaf grip wint wintwealth stablemoney fello gullak
+dezerv powerplay superops facilio zenoti chargebee freshdesk clevertap browserstack
+kotak hdfcbank icici axis yesbank paisabazaar bankbazaar 5paisa angelone motilaloswal
+sharekhan iifl edelweiss nuvama mirae groww acceldata tekion arcesium deshaw
+mediaocean thoughtspot nutanix sprinklr postman ather cars24 truecaller oyo swiggy
