@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from "react";
 
 // Two quiet links and one primary action. Few choices (Hick), and it fits a 300px phone.
 const LINKS = [
-  { href: "/eval", label: "Evaluation", phone: true },
+  { href: "/eval", label: "How it's measured", phone: false },
   { href: "/profile", label: "Profile", phone: false },
 ];
 
@@ -31,8 +31,8 @@ export function NavLinks() {
       })}
       <Link href="/jobs" aria-current={path.startsWith("/jobs") ? "page" : undefined}
         onMouseEnter={() => trigger("/jobs")} onFocus={() => trigger("/jobs")}
-        className="ml-1 whitespace-nowrap rounded-lg bg-accent px-3 py-2 text-small font-semibold text-accent-ink transition-colors hover:bg-accent-hover">
-        <DecodeText text="Find jobs" playKey={play?.href === "/jobs" ? play.n : 0} />
+        className="ml-1 whitespace-nowrap rounded-xl bg-accent px-3.5 py-2 text-small font-semibold text-accent-ink transition-colors hover:bg-accent-hover">
+        <DecodeText text="Ask the agent" playKey={play?.href === "/jobs" ? play.n : 0} />
       </Link>
     </nav>
   );

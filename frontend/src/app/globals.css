@@ -1,34 +1,32 @@
 @import "tailwindcss";
 
-/* Sieve design system (JOURNAL Day 6)
+/* Sieve design system
  *
- * Colour, 60/30/10: black background (60%), neutral greys for text, borders and
+ * Colour, 60/30/10: near-black background (60%), neutral greys for text, borders and
  * surfaces (30%), and ONE accent, orange, used sparingly (10%): the primary button,
- * the active menu item, the ring, key numbers. No gradient text.
+ * the active item, the mark, key numbers. No gradient text.
  *
- * Type: a code font for the whole interface (JetBrains Mono, chosen for readability in
- * long use), a plain sans (Geist) only for long posting text. Mono letters are wide
- * (0.6em each), so the scale is tighter than for a normal font: 12 / 13 / 15 / 18 / 22 /
- * 28 / 40. Headings 1.15 line height and slightly tightened, body 1.65, paragraphs at
- * most ~60 characters wide.
+ * Type: a clean sans (Geist) for the whole interface; the code font (JetBrains Mono) only
+ * where the agent shows its work (tool calls, timings). Scale 12 / 14 / 16 / 20 / 20 /
+ * 36 / 60, headings tight (-0.03em), body 1.6, paragraphs at most ~60 characters wide.
  *
- * Space: an 8-point grid (Tailwind's 2, 4, 6, 8, 12, 16, 24 = 8 to 96px).
- * Layout: every section sits in the same max-width container, text left-aligned.
+ * Space: an 8-point grid, and generous: sections breathe (96-160px apart), so each one
+ * says one thing. Real company logos carry the colour; the chrome stays quiet.
  */
 :root {
   color-scheme: dark;
-  --bg: #000000;
-  --surface: #0a0a0a;
-  --surface-2: #141414;
-  --ink: #ededed;         /* primary text */
-  --muted: #a1a1a1;       /* secondary text, 7.6:1 on black */
-  --faint: #6f6f6f;       /* captions only */
-  --line: #222222;        /* borders */
-  --line-strong: #333333;
+  --bg: #09090b;
+  --surface: #111113;
+  --surface-2: #1a1a1d;
+  --ink: #f2f2f3;         /* primary text */
+  --muted: #a1a1aa;       /* secondary text, 7.4:1 on the background */
+  --faint: #71717a;       /* captions only */
+  --line: #232327;        /* borders */
+  --line-strong: #34343a;
   --accent: #ff6b2c;      /* the one orange */
   --accent-hover: #ff8450;
   --accent-ink: #0a0a0a;  /* text on orange */
-  --accent-soft: #24130b;
+  --accent-soft: #2a1408;
   --fit: #4ade80;
   --fit-soft: #0f2418;
   --unclear: #e7b008;
@@ -56,27 +54,26 @@
   --color-unclear-soft: var(--unclear-soft);
   --color-aside: var(--aside);
   --color-aside-soft: var(--aside-soft);
-  --font-sans: var(--font-jetbrains);    /* the default everywhere */
-  --font-mono: var(--font-jetbrains);
-  --font-read: var(--font-geist-sans);   /* long posting text only */
+  --font-sans: var(--font-geist-sans);   /* the default everywhere */
+  --font-mono: var(--font-jetbrains);    /* the agent's tool log only */
+  --font-read: var(--font-geist-sans);
 
   /* the type scale (font-size / line-height) */
   --text-caption: 0.75rem;   --text-caption--line-height: 1.5;
-  --text-small: 0.8125rem;   --text-small--line-height: 1.55;
-  --text-body: 0.9375rem;    --text-body--line-height: 1.65;
-  --text-lead: 1.125rem;     --text-lead--line-height: 1.6;
-  --text-h3: 1.125rem;       --text-h3--line-height: 1.35;
-  --text-h2: 1.75rem;        --text-h2--line-height: 1.2;
-  --text-h1: 2.5rem;         --text-h1--line-height: 1.15;
+  --text-small: 0.875rem;    --text-small--line-height: 1.55;
+  --text-body: 1rem;         --text-body--line-height: 1.6;
+  --text-lead: 1.25rem;      --text-lead--line-height: 1.55;
+  --text-h3: 1.25rem;        --text-h3--line-height: 1.35;
+  --text-h2: 2.25rem;        --text-h2--line-height: 1.12;
+  --text-h1: 3.75rem;        --text-h1--line-height: 1.04;
 }
 
 body {
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--font-jetbrains), ui-monospace, monospace;
-  font-size: 0.9375rem;
-  line-height: 1.65;
-  font-feature-settings: "calt" 1;   /* contextual alternates on, no code ligatures in prose */
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
 ::selection {
@@ -89,7 +86,7 @@ body {
   outline-offset: 2px;
 }
 
-h1, h2, h3 { letter-spacing: -0.02em; }
+h1, h2, h3 { letter-spacing: -0.03em; }
 
 /* the one decoration: a soft orange light along the top of the page, fading into black */
 .top-gradient {
@@ -98,7 +95,7 @@ h1, h2, h3 { letter-spacing: -0.02em; }
   height: 520px;
   z-index: -1;
   pointer-events: none;
-  background: radial-gradient(100% 100% at 50% -40%, rgb(255 107 44 / 0.28) 0%, rgb(255 107 44 / 0.08) 40%, transparent 70%);
+  background: radial-gradient(60% 90% at 50% -30%, rgb(255 107 44 / 0.22) 0%, rgb(255 107 44 / 0.06) 45%, transparent 75%);
 }
 
 /* ---------------------------------------------------------------- the ring mark (logo) */
@@ -158,3 +155,31 @@ html.intro .rise { animation-play-state: paused; }
 
 /* hatched cells in the company grid */
 .hatch { background-image: repeating-linear-gradient(135deg, rgb(255 255 255 / 0.045) 0 1px, transparent 1px 7px); }
+
+/* ---------------------------------------------------------------- logo wall: an endless, slow strip */
+@keyframes marquee { to { transform: translateX(-50%); } }
+.marquee { display: flex; width: max-content; animation: marquee 60s linear infinite; }
+.marquee:hover { animation-play-state: paused; }
+.fade-x { mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+
+/* the prompt box: a soft orange halo while focused */
+.prompt-glow { transition: box-shadow 0.25s ease, border-color 0.25s ease; }
+.prompt-glow input:focus-visible, .prompt-glow textarea:focus-visible { outline: none; } /* the halo is the focus ring */
+.prompt-glow:focus-within { border-color: rgb(255 107 44 / 0.55); box-shadow: 0 0 0 4px rgb(255 107 44 / 0.10), 0 20px 60px -20px rgb(255 107 44 / 0.35); }
+
+/* a faint dot grid behind the hero */
+.dot-grid {
+  background-image: radial-gradient(rgb(255 255 255 / 0.07) 1px, transparent 1px);
+  background-size: 24px 24px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 30%, transparent 75%);
+}
+
+/* "working" text: a light sweep across it */
+@keyframes shimmer { to { background-position: -200% 0; } }
+.shimmer {
+  background: linear-gradient(90deg, var(--muted) 0%, var(--muted) 40%, var(--ink) 50%, var(--muted) 60%, var(--muted) 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: shimmer 2s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) { .shimmer { color: var(--muted); background: none; } }

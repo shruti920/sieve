@@ -2,336 +2,447 @@
 - slug: openai
   ats: ashby
   name: OpenAI
+  domain: openai.com
 - slug: harvey
   ats: ashby
   name: Harvey
+  domain: harvey.ai
 - slug: samsara
   ats: greenhouse
   name: Samsara
+  domain: samsara.com
 - slug: gitlab
   ats: greenhouse
   name: GitLab
+  domain: gitlab.com
 - slug: coinbase
   ats: greenhouse
   name: Coinbase
+  domain: coinbase.com
 - slug: airwallex
   ats: ashby
   name: Airwallex
+  domain: airwallex.com
 - slug: clickhouse
   ats: ashby
-  name: Clickhouse
+  name: ClickHouse
+  domain: clickhouse.com
 - slug: ramp
   ats: ashby
   name: Ramp
+  domain: ramp.com
 - slug: paytm
   ats: lever
   name: Paytm
+  domain: paytm.com
 - slug: stripe
   ats: greenhouse
   name: Stripe
+  domain: stripe.com
 - slug: swiggy
   ats: smartrecruiters
-  name: SWIGGY
+  name: Swiggy
+  domain: swiggy.com
 - slug: grafanalabs
   ats: greenhouse
   name: Grafana Labs
+  domain: grafana.com
 - slug: databricks
   ats: greenhouse
   name: Databricks
+  domain: databricks.com
 - slug: plaid
   ats: ashby
   name: Plaid
+  domain: plaid.com
 - slug: twilio
   ats: greenhouse
   name: Twilio
+  domain: twilio.com
 - slug: cohere
   ats: ashby
   name: Cohere
+  domain: cohere.com
 - slug: okta
   ats: greenhouse
   name: Okta
+  domain: okta.com
 - slug: reddit
   ats: greenhouse
   name: Reddit
+  domain: reddit.com
 - slug: baseten
   ats: ashby
   name: Baseten
+  domain: baseten.co
 - slug: notion
   ats: ashby
   name: Notion
+  domain: notion.so
 - slug: elevenlabs
   ats: ashby
-  name: Elevenlabs
+  name: ElevenLabs
+  domain: elevenlabs.io
 - slug: instacart
   ats: greenhouse
   name: Instacart
+  domain: instacart.com
 - slug: temporal
   ats: ashby
   name: Temporal
+  domain: temporal.io
 - slug: supabase
   ats: ashby
   name: Supabase
+  domain: supabase.com
 - slug: tekion
   ats: ashby
   name: Tekion
+  domain: tekion.com
 - slug: perplexity
   ats: ashby
   name: Perplexity
+  domain: perplexity.ai
 - slug: pinterest
   ats: greenhouse
   name: Pinterest
+  domain: pinterest.com
 - slug: rubrik
   ats: greenhouse
-  name: Rubrik Job Board
+  name: Rubrik
+  domain: rubrik.com
 - slug: mongodb
   ats: greenhouse
   name: MongoDB
+  domain: mongodb.com
 - slug: meesho
   ats: lever
   name: Meesho
+  domain: meesho.com
 - slug: anthropic
   ats: greenhouse
   name: Anthropic
+  domain: anthropic.com
 - slug: mercury
   ats: greenhouse
   name: Mercury
+  domain: mercury.com
 - slug: dropbox
   ats: greenhouse
   name: Dropbox
+  domain: dropbox.com
 - slug: freshworks
   ats: smartrecruiters
   name: Freshworks
+  domain: freshworks.com
 - slug: sentry
   ats: ashby
   name: Sentry
+  domain: sentry.io
 - slug: replit
   ats: ashby
   name: Replit
+  domain: replit.com
 - slug: amplitude
   ats: ashby
   name: Amplitude
+  domain: amplitude.com
 - slug: sigmoid
   ats: greenhouse
   name: Sigmoid
+  domain: sigmoid.com
 - slug: sierra
   ats: ashby
   name: Sierra
+  domain: sierra.ai
 - slug: zeta
   ats: lever
   name: Zeta
+  domain: zeta.tech
 - slug: sarvam
   ats: ashby
   name: Sarvam
+  domain: sarvam.ai
 - slug: inmobi
   ats: greenhouse
-  name: 'InMobi '
+  name: InMobi
+  domain: inmobi.com
 - slug: langchain
   ats: ashby
-  name: Langchain
+  name: LangChain
+  domain: langchain.com
 - slug: airbnb
   ats: greenhouse
   name: Airbnb
+  domain: airbnb.com
 - slug: zenoti
   ats: greenhouse
   name: Zenoti
+  domain: zenoti.com
 - slug: linear
   ats: ashby
   name: Linear
+  domain: linear.app
 - slug: webflow
   ats: ashby
   name: Webflow
+  domain: webflow.com
 - slug: ema
   ats: ashby
   name: Ema
+  domain: ema.co
 - slug: hackerrank
   ats: greenhouse
-  name: HackerRank Careers
+  name: HackerRank
+  domain: hackerrank.com
 - slug: acceldata
   ats: lever
   name: Acceldata
+  domain: acceldata.io
 - slug: mindtickle
   ats: lever
   name: Mindtickle
+  domain: mindtickle.com
 - slug: bureau
   ats: ashby
   name: Bureau
+  domain: bureau.id
 - slug: elastic
   ats: greenhouse
   name: Elastic
+  domain: elastic.co
 - slug: decagon
   ats: ashby
   name: Decagon
+  domain: decagon.ai
 - slug: nium
   ats: lever
   name: Nium
+  domain: nium.com
 - slug: signoz
   ats: ashby
-  name: Signoz
+  name: SigNoz
+  domain: signoz.io
 - slug: pocketfm
   ats: lever
-  name: Pocketfm
+  name: Pocket FM
+  domain: pocketfm.com
 - slug: fampay
   ats: lever
-  name: Fampay
+  name: FamPay
+  domain: fampay.in
 - slug: headout
   ats: ashby
   name: Headout
+  domain: headout.com
 - slug: truecaller
   ats: greenhouse
   name: Truecaller
+  domain: truecaller.com
 - slug: druva
   ats: greenhouse
   name: Druva
+  domain: druva.com
 - slug: glance
   ats: greenhouse
   name: Glance
+  domain: glance.com
 - slug: discord
   ats: greenhouse
   name: Discord
+  domain: discord.com
 - slug: flexport
   ats: greenhouse
   name: Flexport
+  domain: flexport.com
 - slug: mixpanel
   ats: greenhouse
   name: Mixpanel
+  domain: mixpanel.com
 - slug: gusto
   ats: greenhouse
-  name: Gusto, Inc.
+  name: Gusto
+  domain: gusto.com
 - slug: groww
   ats: greenhouse
   name: Groww
+  domain: groww.in
 - slug: cred
   ats: lever
-  name: Cred
+  name: CRED
+  domain: cred.club
 - slug: posthog
   ats: ashby
-  name: Posthog
+  name: PostHog
+  domain: posthog.com
 - slug: zapier
   ats: ashby
   name: Zapier
+  domain: zapier.com
 - slug: bounce
   ats: ashby
   name: Bounce
+  domain: usebounce.com
 - slug: bolna
   ats: ashby
   name: Bolna
+  domain: bolna.ai
 - slug: branch
   ats: greenhouse
   name: Branch
+  domain: branchapp.com
 - slug: kredx
   ats: smartrecruiters
-  name: Kredx
+  name: KredX
+  domain: kredx.com
 - slug: ixigo
   ats: smartrecruiters
   name: ixigo
+  domain: ixigo.com
 - slug: atlan
   ats: ashby
   name: Atlan
+  domain: atlan.com
 - slug: observeai
   ats: greenhouse
   name: Observe.AI
+  domain: observe.ai
 - slug: togetherai
   ats: greenhouse
   name: Together AI
+  domain: together.ai
 - slug: neon
   ats: lever
   name: Neon
+  domain: neon.tech
 - slug: vegrow
   ats: smartrecruiters
   name: Vegrow
+  domain: vegrow.in
 - slug: turing
   ats: greenhouse
   name: Turing
+  domain: turing.com
 - slug: intercom
   ats: greenhouse
   name: Fin
+  domain: fin.ai
 - slug: pinecone
   ats: ashby
   name: Pinecone
+  domain: pinecone.io
 - slug: velocity
   ats: ashby
   name: Velocity
 - slug: composio
   ats: ashby
   name: Composio
+  domain: composio.dev
 - slug: llamaindex
   ats: ashby
-  name: Llamaindex
+  name: LlamaIndex
+  domain: llamaindex.ai
 - slug: algolia
   ats: greenhouse
   name: Algolia
+  domain: algolia.com
 - slug: slice
   ats: greenhouse
   name: Slice
+  domain: slicelife.com
 - slug: fi
   ats: lever
   name: Fi
+  domain: tryfi.com
 - slug: unacademy
   ats: smartrecruiters
   name: Unacademy
+  domain: unacademy.com
 - slug: vercel
   ats: greenhouse
   name: Vercel
+  domain: vercel.com
 - slug: runway
   ats: ashby
   name: Runway
+  domain: runwayml.com
 - slug: airtable
   ats: greenhouse
   name: Airtable
+  domain: airtable.com
 - slug: asana
   ats: greenhouse
   name: Asana
+  domain: asana.com
 - slug: figma
   ats: greenhouse
   name: Figma
+  domain: figma.com
 - slug: weaviate
   ats: ashby
   name: Weaviate
+  domain: weaviate.io
 - slug: modal
   ats: ashby
   name: Modal
+  domain: modal.com
 - slug: devrev
   ats: greenhouse
   name: DevRev
+  domain: devrev.ai
 - slug: quicko
   ats: smartrecruiters
   name: Quicko
+  domain: quicko.com
 - slug: smallest
   ats: ashby
   name: Smallest
+  domain: smallest.ai
 - slug: plural
   ats: ashby
   name: Plural
+  domain: plural.sh
 - slug: upstox
   ats: smartrecruiters
-  name: upstox
+  name: Upstox
+  domain: upstox.com
 - slug: cars24
   ats: smartrecruiters
   name: Cars24
+  domain: cars24.com
 - slug: whatfix
   ats: smartrecruiters
   name: Whatfix
+  domain: whatfix.com
 - slug: cloudflare
   ats: greenhouse
   name: Cloudflare
+  domain: cloudflare.com
 - slug: scaleai
   ats: greenhouse
   name: Scale AI
+  domain: scale.com
 - slug: brex
   ats: greenhouse
   name: Brex
+  domain: brex.com
 - slug: chime
   ats: greenhouse
-  name: Chime Financial, Inc
+  name: Chime
+  domain: chime.com
 - slug: lendingkart
   ats: smartrecruiters
   name: Lendingkart
+  domain: lendingkart.com
 - slug: nobroker
   ats: smartrecruiters
   name: NoBroker
+  domain: nobroker.in
 - slug: loophealth
   ats: smartrecruiters
   name: Loop Health
+  domain: loophealth.com
 - slug: newtonschool
   ats: smartrecruiters
   name: Newton School
+  domain: newtonschool.co

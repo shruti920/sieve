@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { api, ApiError, type Fit, type FitItem, type JobDetail } from "@/lib/api";
+import { CompanyLogo } from "./company-logo";
 import { RingLoader } from "./ring-mark";
 import { Badge, ErrorNote, EvidenceList, JobBadges, Spinner } from "./ui";
 
@@ -64,13 +65,17 @@ export function JobDrawer({ jobId, user, onClose }: { jobId: number; user: strin
           {job && (
             <>
               <section>
-                <h2 className="text-[1.5625rem] font-semibold leading-tight tracking-tight">{job.title}</h2>
-                <p className="mt-2 text-muted"><span className="text-ink">{job.company}</span> · {job.location || "Location not given"}</p>
+                <div className="flex items-center gap-3">
+                  <CompanyLogo name={job.company} domain={job.domain} size={44} />
+                  <p className="min-w-0 text-muted"><span className="block font-medium text-ink">{job.company}</span>
+                    <span className="block truncate text-small">{job.location || "Location not given"}</span></p>
+                </div>
+                <h2 className="mt-5 text-[1.75rem] font-semibold leading-tight tracking-tight">{job.title}</h2>
                 <div className="mt-3"><JobBadges job={job} /></div>
                 {!job.open && <p className="mt-3 text-sm text-aside">This posting has closed.</p>}
                 {job.url && (
                   <a href={job.url} target="_blank" rel="noopener noreferrer"
-                    className="bg-accent mt-6 inline-flex h-11 items-center gap-2 rounded-lg px-5 text-sm font-medium text-accent-ink hover:bg-accent-hover">
+                    className="bg-accent mt-6 inline-flex h-11 items-center gap-2 rounded-xl px-5 text-sm font-medium text-accent-ink hover:bg-accent-hover">
                     Open the posting ↗
                   </a>
                 )}

@@ -26,7 +26,9 @@ from pathlib import Path
 from fastapi import Depends, FastAPI, HTTPException, Query
 from pydantic import BaseModel, Field
 
-from . import agent, db, facts, llm, memory
+import yaml
+
+from . import agent, config, db, facts, llm, memory
 from . import evaluate as E
 from . import rerank as R
 from . import search as S
@@ -62,8 +64,22 @@ def spend_llm_call(user: str) -> None:
 
 # ---------------------------------------------------------------- jobs
 
+# Display name and website domain per company slug, from companies.yaml. The domain lets
+# the web app show the company's logo; the name here wins over the one stored at ingest,
+# so a fixed name shows at once instead of after the next daily run.
+BRANDS: dict[str, dict] = {
+    c["slug"]: {"name": c.get("name"), "domain": c.get("domain")}
+    for c in yaml.safe_load(config.COMPANIES_FILE.read_text(encoding="utf-8-sig"))
+}
+
+
+def brand(slug: str | None, fallback: str) -> tuple[str, str | None]:
+    b = BRANDS.get(slug or "", {})
+    return (b.get("name") or fallback).strip(), b.get("domain")
+
+
 JOB_SELECT = """select j.id, j.title, j.url, j.location_raw as location, j.first_seen_at,
-                       coalesce(c.name, initcap(c.slug)) as company, f.seniority, f.min_years,
+                       coalesce(c.name, initcap(c.slug)) as company, c.slug as company_slug, f.seniority, f.min_years,
                        f.work_mode, f.in_pool, f.source, f.evidence, d.data as details, d.verified"""
 JOB_FROM = """from jobs j join companies c on c.id = j.company_id
               join job_facts f on f.job_id = j.id
@@ -72,7 +88,8 @@ JOB_FROM = """from jobs j join companies c on c.id = j.company_id
 
 def job_card(r: dict) -> dict:
     """One job as the web app shows it: facts, each with its evidence."""
-    out = {"id": r["id"], "title": r["title"], "company": r["company"], "url": r["url"],
+    company, domain = brand(r.get("company_slug"), r["company"])
+    out = {"id": r["id"], "title": r["title"], "company": company, "domain": domain, "url": r["url"],
            "location": agent.short_location(r["location"], 90), "level": r["seniority"],
            "min_years": r["min_years"], "work_mode": r["work_mode"],
            "status": {True: "fits", None: "unclear", False: "set_aside"}[r["in_pool"]],
@@ -261,14 +278,16 @@ def stats():
             "order by id desc limit 1").fetchone()
         companies = conn.execute("select count(*) as n from companies where active").fetchone()["n"]
         # companies with the most open jobs, for the landing page's "reading the boards of" strip
-        names = [r["name"] for r in conn.execute(
+        top = conn.execute(
             # only companies with a stored display name: a slug like "openai" can't be
             # capitalised correctly ("Openai")
-            """select c.name, count(*) as n
+            """select c.slug, c.name, count(*) as n
                from companies c join jobs j on j.company_id = c.id
                where c.active and c.name is not null and j.closed_at is null
-               group by 1 order by n desc limit 28""")]
-    return {**facts.pool_stats(), "companies": companies, "company_names": names,
+               group by 1, 2 order by n desc limit 40""").fetchall()
+        logos = [dict(zip(("name", "domain"), brand(r["slug"], r["name"]))) for r in top]
+    return {**facts.pool_stats(), "companies": companies,
+            "company_names": [x["name"] for x in logos[:28]], "company_logos": logos,
             "last_ingest": last["finished_at"].isoformat() if last else None}
 
 

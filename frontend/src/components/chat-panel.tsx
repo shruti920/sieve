@@ -3,49 +3,67 @@
 import Link from "next/link";
 import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";
 import { api, ApiError, type ChatReply, type Job, type Pref } from "@/lib/api";
+import { CompanyLogo } from "./company-logo";
+import { JobCard } from "./job-card";
 import { RingMark } from "./ring-mark";
-import { ErrorNote, levelText } from "./ui";
+import { ErrorNote } from "./ui";
 
 type Msg =
   | { role: "user"; text: string }
   | { role: "assistant"; reply: ChatReply }
   | { role: "error"; text: string };
 
-const STARTERS = [
-  "I never want sales roles. Find me backend internships.",
-  "Which internships accept 2027 graduates?",
-  "Why don't I see any senior jobs at Rubrik?",
+export const STARTERS: { label: string; prompt: string }[] = [
+  { label: "Backend internships, no sales", prompt: "I never want sales roles. Find me backend internships." },
+  { label: "Open to the 2027 batch", prompt: "Which internships accept 2027 graduates?" },
+  { label: "Remote roles for freshers", prompt: "Show me remote jobs open to freshers with 0 years of experience." },
+  { label: "Why no senior jobs at Rubrik?", prompt: "Why don't I see any senior jobs at Rubrik?" },
 ];
+
+const KIND_LABEL: Record<string, string> = {
+  exclude_word: "No",
+  exclude_company: "Not at",
+  city: "Only",
+  level: "Level",
+  like: "Prefers",
+};
 
 const reducedMotion = () =>
   typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/** The agent, as a terminal you can watch: your line, the tools it really called (with
- *  timings), the answer streaming in, then the jobs it cited as cards. Nothing here is
- *  decoration: every log line is a real step from the server's trace. */
-export function ChatPanel({ user, hasResume, onOpenJob, onPrefsChange }: {
+type Logo = { name: string; domain: string | null };
+
+/** The agent, as a full-page conversation. Before the first message: one big question, a
+ *  prompt box, suggestions, and the companies it reads. After: your messages on the right;
+ *  Sieve's on the left with the tools it really called (from the server's trace), the
+ *  answer, then the jobs it cited as cards. */
+export function ChatPanel({ user, hasResume, onOpenJob, onPrefsChange, filters, onRemoveFilter, initialPrompt, logos }: {
   user: string;
   hasResume: boolean | null;
   onOpenJob: (id: number) => void;
   onPrefsChange: (prefs: Pref[]) => void;
+  filters: Pref[];
+  onRemoveFilter: (id: number) => void;
+  initialPrompt?: string;
+  logos: Logo[];
 }) {
   const [msgs, setMsgs] = useState<Msg[]>([]);
-  const [text, setText] = useState("");
   const [busySince, setBusySince] = useState<number | null>(null);
   const [fresh, setFresh] = useState(true); // next message starts a new server-side conversation
-  const endRef = useRef<HTMLDivElement>(null);
-  const inputRef = useRef<HTMLTextAreaElement>(null);
+  const scroller = useRef<HTMLDivElement>(null);
+  const sentInitial = useRef(false);
   const busy = busySince != null;
+  const empty = msgs.length === 0 && !busy;
 
-  // braces matter: scrollIntoView returns a Promise in newer browsers, and an effect may only return a cleanup
+  // scroll the conversation itself, never the page (scrollIntoView would move the window too)
   useEffect(() => {
-    if (msgs.length) endRef.current?.scrollIntoView({ behavior: "smooth", block: "end" }); // not on an empty chat
+    const el = scroller.current;
+    if (el) el.scrollTo({ top: el.scrollHeight, behavior: reducedMotion() ? "auto" : "smooth" });
   }, [msgs, busy]);
 
   async function send(message: string) {
     const m = message.trim();
     if (!m || busy) return;
-    setText("");
     setMsgs((x) => [...x, { role: "user", text: m }]);
     setBusySince(Date.now());
     try {
@@ -57,80 +75,180 @@ export function ChatPanel({ user, hasResume, onOpenJob, onPrefsChange }: {
       setMsgs((x) => [...x, { role: "error", text: (e as ApiError).message }]);
     } finally {
       setBusySince(null);
-      inputRef.current?.focus();
     }
   }
 
-  return (
-    <section aria-label="Ask Sieve" className="flex h-full min-h-0 flex-col overflow-hidden rounded-xl border border-line bg-surface">
-      <div className="flex items-center justify-between gap-3 border-b border-line px-4 py-3">
-        <span className="flex min-w-0 items-center gap-2 whitespace-nowrap text-small font-semibold">
-          <RingMark size={20} spinning={busy} /> sieve-agent
-          <span className="ml-1 hidden items-center gap-1.5 font-normal text-muted min-[380px]:flex">
-            <span className={`h-1.5 w-1.5 rounded-full ${busy ? "bg-unclear" : "bg-fit"}`} />
-            {busy ? "working" : "ready"}
-          </span>
-        </span>
-        <span className="flex shrink-0 items-center gap-1 text-caption">
-          <Link href="/profile" className="rounded-md px-2 py-1 text-muted hover:text-ink"
-            title={hasResume ? "Your resume is saved" : "Add your resume to judge fit"}>
-            resume {hasResume ? "✓" : "+"}
-          </Link>
-          {msgs.length > 0 && (
-            <button onClick={() => { setMsgs([]); setFresh(true); }} className="rounded-md px-2 py-1 text-muted hover:text-ink">
-              new
-            </button>
-          )}
-        </span>
-      </div>
+  // a question typed on the landing page arrives as ?q=...: ask it once
+  useEffect(() => {
+    if (!initialPrompt || sentInitial.current) return;
+    sentInitial.current = true;
+    send(initialPrompt);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- run once, for the prompt we arrived with
+  }, [initialPrompt]);
 
-      <div className="min-h-0 flex-1 space-y-5 overflow-y-auto overflow-x-hidden px-4 py-5 text-small" aria-live="polite">
-        {msgs.length === 0 && (
-          <div>
-            <p className="text-h3 font-semibold text-ink">What are you looking for?</p>
-            <p className="mt-2 text-muted">
-              Say what you want and what you never want. Lasting dealbreakers are saved, in your words, and applied to
-              every search.
-            </p>
-            <div className="mt-5 grid grid-cols-1 gap-1">
-              {STARTERS.map((s) => (
-                <button key={s} onClick={() => send(s)}
-                  className="group flex gap-2 rounded-md px-2 py-2 text-left text-muted transition-colors hover:bg-surface-2 hover:text-ink">
-                  <span className="text-accent">›</span>{s}
-                </button>
-              ))}
-            </div>
+  const toolbar = (
+    <div className="flex items-center gap-1 text-small">
+      <Link href="/profile" className="rounded-lg px-2.5 py-1.5 text-muted transition-colors hover:bg-surface-2 hover:text-ink"
+        title={hasResume ? "Your resume is saved" : "Add your resume so Sieve can judge your fit"}>
+        {hasResume ? "Resume ✓" : "+ Add resume"}
+      </Link>
+      {msgs.length > 0 && (
+        <button onClick={() => { setMsgs([]); setFresh(true); }}
+          className="rounded-lg px-2.5 py-1.5 text-muted transition-colors hover:bg-surface-2 hover:text-ink">
+          New chat
+        </button>
+      )}
+    </div>
+  );
+
+  if (empty) {
+    return (
+      // scrolls when it doesn't fit (phones); my-auto centres it without clipping the top
+      <section aria-label="Ask Sieve" className="flex h-full flex-col overflow-y-auto">
+        <div className="flex justify-end">{toolbar}</div>
+        <div className="mx-auto my-auto w-full max-w-2xl py-6">
+          <div className="rise flex justify-center"><RingMark size={44} /></div>
+          <h2 className="rise mt-6 text-center text-[2rem] font-semibold leading-tight tracking-tight sm:text-[2.5rem]" style={{ animationDelay: "60ms" }}>
+            What job are you looking for?
+          </h2>
+          <p className="rise mx-auto mt-3 max-w-[52ch] text-center text-body text-muted" style={{ animationDelay: "120ms" }}>
+            Describe it in your own words. Sieve searches today&apos;s openings, shows every step, and remembers your
+            dealbreakers.
+          </p>
+          <div className="rise mt-8" style={{ animationDelay: "180ms" }}>
+            <Composer onSend={send} busy={busy} large autoFocus />
           </div>
-        )}
-        {msgs.map((m, i) =>
-          m.role === "user" ? (
-            <p key={i} className="flex gap-2 text-ink"><span className="text-accent">›</span><span className="min-w-0 break-words">{m.text}</span></p>
-          ) : m.role === "error" ? (
-            <ErrorNote key={i}>{m.text}</ErrorNote>
-          ) : (
-            <AssistantMessage key={i} reply={m.reply} onOpenJob={onOpenJob} />
-          ),
-        )}
-        {busySince != null && <Working since={busySince} />}
-        <div ref={endRef} />
+          <div className="rise mt-4 flex flex-wrap justify-center gap-2" style={{ animationDelay: "240ms" }}>
+            {STARTERS.map((s) => (
+              <button key={s.label} onClick={() => send(s.prompt)}
+                className="rounded-full border border-line bg-surface px-3.5 py-1.5 text-small text-muted transition-colors hover:border-line-strong hover:text-ink">
+                {s.label}
+              </button>
+            ))}
+          </div>
+          <Remembered filters={filters} onRemove={onRemoveFilter} className="mt-6 justify-center" />
+          {logos.length > 0 && (
+            <div className="rise mt-12" style={{ animationDelay: "300ms" }}>
+              <p className="text-center text-caption text-faint">Reading today&apos;s open roles at</p>
+              <ul className="mt-3 flex flex-wrap justify-center gap-2">
+                {logos.slice(0, 12).map((l) => (
+                  <li key={l.name} title={l.name}><CompanyLogo name={l.name} domain={l.domain} size={28} /></li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      </section>
+    );
+  }
+
+  return (
+    <section aria-label="Conversation with Sieve" className="flex h-full min-h-0 flex-col">
+      <div className="flex items-center justify-between gap-3 pb-2">
+        <span className="flex items-center gap-2 text-small text-muted">
+          <span className={`h-1.5 w-1.5 rounded-full ${busy ? "animate-pulse bg-unclear" : "bg-fit"}`} />
+          {busy ? "Sieve is working" : "Sieve agent"}
+        </span>
+        {toolbar}
       </div>
 
-      <form onSubmit={(e) => { e.preventDefault(); send(text); }} className="border-t border-line p-3">
-        <label htmlFor="chat-input" className="sr-only">Message Sieve</label>
-        <div className="flex items-end gap-2 rounded-lg border border-line bg-black py-1.5 pl-3 pr-1.5 focus-within:border-line-strong">
-          <span aria-hidden className="pb-2.5 text-small text-accent">›</span>
-          <textarea id="chat-input" ref={inputRef} rows={2} value={text} onChange={(e) => setText(e.target.value)}
-            onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(text); } }}
-            placeholder="only Bengaluru or remote, and I like fintech"
-            className="min-h-[44px] min-w-0 flex-1 resize-none bg-transparent py-2 text-small placeholder:text-faint focus:outline-none" />
-          <button type="submit" disabled={busy || !text.trim()} aria-label="Send"
-            className="grid h-10 w-10 shrink-0 place-items-center rounded-md bg-accent text-body font-semibold text-accent-ink transition-colors hover:bg-accent-hover disabled:opacity-30">
-            ↵
-          </button>
+      <div ref={scroller} className="-mx-4 min-h-0 flex-1 overflow-y-auto overflow-x-hidden px-4" aria-live="polite">
+        <div className="mx-auto max-w-3xl space-y-8 py-6">
+          {msgs.map((m, i) =>
+            m.role === "user" ? (
+              <div key={i} className="flex justify-end">
+                <p className="max-w-[85%] whitespace-pre-wrap break-words rounded-2xl rounded-br-md bg-surface-2 px-4 py-2.5 text-body text-ink">
+                  {m.text}
+                </p>
+              </div>
+            ) : m.role === "error" ? (
+              <ErrorNote key={i}>{m.text}</ErrorNote>
+            ) : (
+              <AssistantMessage key={i} reply={m.reply} onOpenJob={onOpenJob} />
+            ),
+          )}
+          {busySince != null && <Working since={busySince} />}
         </div>
-        <p className="mt-2 hidden text-caption text-faint sm:block">Enter to send · Shift+Enter for a new line</p>
-      </form>
+      </div>
+
+      <div className="mx-auto w-full max-w-3xl pt-3">
+        <Remembered filters={filters} onRemove={onRemoveFilter} className="mb-2" />
+        <Composer onSend={send} busy={busy} />
+        <p className="mt-2 hidden text-center text-caption text-faint sm:block">
+          Sieve can be wrong. Every job links to its real posting: check it before you apply.
+        </p>
+      </div>
     </section>
+  );
+}
+
+/** The dealbreakers the agent has saved, in the user's words, removable in one click. */
+function Remembered({ filters, onRemove, className = "" }: { filters: Pref[]; onRemove: (id: number) => void; className?: string }) {
+  if (!filters.length) return null;
+  return (
+    <div className={`flex flex-wrap items-center gap-1.5 text-small ${className}`}>
+      <span className="text-faint">Remembered:</span>
+      {filters.map((p) => (
+        <span key={p.id} title={`You said: "${p.said}"`}
+          className="inline-flex items-center gap-1 rounded-full border border-accent/25 bg-accent-soft py-0.5 pl-2.5 pr-1 text-accent">
+          {KIND_LABEL[p.kind] ?? p.kind} {p.value}
+          <button onClick={() => onRemove(p.id)} aria-label={`Forget ${KIND_LABEL[p.kind] ?? p.kind} ${p.value}`}
+            className="grid h-5 w-5 place-items-center rounded-full text-accent/70 hover:bg-accent/15 hover:text-accent">×</button>
+        </span>
+      ))}
+    </div>
+  );
+}
+
+/** The prompt box: grows with the text, Enter sends, Shift+Enter adds a line. */
+function Composer({ onSend, busy, large = false, autoFocus = false }: {
+  onSend: (text: string) => void;
+  busy: boolean;
+  large?: boolean;
+  autoFocus?: boolean;
+}) {
+  const [text, setText] = useState("");
+  const ref = useRef<HTMLTextAreaElement>(null);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    el.style.height = "auto";
+    el.style.height = `${Math.min(el.scrollHeight, 200)}px`;
+  }, [text]);
+
+  useEffect(() => { if (!busy) ref.current?.focus({ preventScroll: true }); }, [busy]);
+
+  function submit() {
+    if (!text.trim() || busy) return;
+    onSend(text);
+    setText("");
+  }
+
+  return (
+    <form onSubmit={(e) => { e.preventDefault(); submit(); }}
+      className={`prompt-glow flex items-end gap-2 rounded-2xl border border-line-strong bg-surface ${large ? "p-2.5 pl-5" : "p-2 pl-4"}`}>
+      <label htmlFor="chat-input" className="sr-only">Message Sieve</label>
+      <textarea id="chat-input" ref={ref} rows={1} value={text} autoFocus={autoFocus}
+        onChange={(e) => setText(e.target.value)}
+        onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); submit(); } }}
+        placeholder={large ? "e.g. Frontend internship in Bengaluru, no sales, I like fintech" : "Ask a follow-up, or add a dealbreaker…"}
+        className={`min-w-0 flex-1 resize-none bg-transparent text-ink placeholder:text-faint focus:outline-none focus-visible:outline-none ${large ? "min-h-[56px] py-3.5 text-lead" : "min-h-[44px] py-2.5 text-body"}`} />
+      <button type="submit" disabled={busy || !text.trim()} aria-label="Send"
+        className={`grid shrink-0 place-items-center rounded-xl bg-accent text-accent-ink transition-all hover:bg-accent-hover disabled:bg-surface-2 disabled:text-faint ${large ? "h-12 w-12" : "h-11 w-11"}`}>
+        <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+          <path d="M10 16V4M4.5 9.5 10 4l5.5 5.5" />
+        </svg>
+      </button>
+    </form>
+  );
+}
+
+function Avatar({ spinning = false }: { spinning?: boolean }) {
+  return (
+    <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-line bg-surface">
+      <RingMark size={18} spinning={spinning} />
+    </span>
   );
 }
 
@@ -141,12 +259,15 @@ function Working({ since }: { since: number }) {
     const id = window.setInterval(() => setNow(Date.now()), 100);
     return () => window.clearInterval(id);
   }, []);
+  const s = (now - since) / 1000;
   return (
-    <p role="status" className="flex items-center gap-2 text-muted">
-      <RingMark size={16} spinning />
-      working · {((now - since) / 1000).toFixed(1)}s
-      <span className="text-faint">(free AI models take 3 to 20 s)</span>
-    </p>
+    <div role="status" className="flex items-start gap-3">
+      <Avatar spinning />
+      <div className="pt-1">
+        <p className="shimmer text-body">{s < 3 ? "Reading your request…" : s < 8 ? "Searching today's openings…" : "Checking the postings…"}</p>
+        <p className="mt-1 font-mono text-caption text-faint">{s.toFixed(1)}s · free AI models take 3 to 20 s</p>
+      </div>
+    </div>
   );
 }
 
@@ -181,58 +302,57 @@ function AssistantMessage({ reply, onOpenJob }: { reply: ChatReply; onOpenJob: (
   const shownChars = Math.round(Math.min(1, Math.max(0, t - answerStart) / streamMs) * reply.answer.length);
   const streaming = t >= answerStart && t < answerStart + streamMs;
   const partial = reply.answer.slice(0, shownChars).replace(/\[job:?\s*\d*$/, ""); // hide a half-typed citation
+  const cited = order.map((id) => reply.jobs[id]).filter(Boolean);
 
   return (
-    <div className="space-y-3">
-      {reply.steps.length > 0 && (
-        <ul className="space-y-1 border-l border-line-strong pl-3 text-caption text-muted">
-          {reply.steps.map((s, i) =>
-            t >= i * STEP_MS ? (
-              <li key={i} className="break-words">
-                <span className="text-ink">→ {s.tool}</span>
-                <span className="text-faint">({shortArgs(s.args)})</span>{" "}
-                {s.ok ? <span className="text-fit">✓</span> : <span className="text-unclear">✗</span>}{" "}
-                <span className="text-faint">{s.ms} ms</span>
-              </li>
-            ) : null,
-          )}
-        </ul>
-      )}
-      {t >= answerStart && (
-        <div className={streaming ? "caret" : ""}>
-          <AnswerText text={partial} order={order} jobs={reply.jobs} onOpenJob={onOpenJob} />
-        </div>
-      )}
-      {t >= end && order.length > 0 && (
-        <ol className="grid grid-cols-1 gap-2">
-          {order.map((id, i) => {
-            const job = reply.jobs[id];
-            if (!job) return null;
-            return (
-              <li key={id} className="rise" style={{ animationDelay: `${i * 70}ms` }}>
-                <button onClick={() => onOpenJob(Number(id))}
-                  className="flex w-full gap-3 rounded-lg border border-line bg-black p-3 text-left transition-colors hover:border-line-strong">
-                  <span className="text-caption text-accent">[{i + 1}]</span>
-                  <span className="min-w-0 flex-1">
-                    <span className="block font-semibold text-ink">{job.title}</span>
-                    <span className="mt-0.5 block truncate text-caption text-muted">
-                      {job.company} · {job.location || "location not given"} · {levelText(job)}
+    <div className="flex items-start gap-3">
+      <Avatar spinning={t < answerStart} />
+      <div className="min-w-0 flex-1 space-y-4 pt-1">
+        {reply.steps.length > 0 && (
+          <details open className="group rounded-xl border border-line bg-surface/60">
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-3.5 py-2.5 text-small text-muted hover:text-ink">
+              <span>
+                Used {reply.steps.length} tool{reply.steps.length === 1 ? "" : "s"}
+                <span className="text-faint"> · {reply.seconds}s</span>
+              </span>
+              <span aria-hidden className="text-faint transition-transform group-open:rotate-180">⌄</span>
+            </summary>
+            <ul className="space-y-1 border-t border-line px-3.5 py-2.5 font-mono text-caption text-muted">
+              {reply.steps.map((s, i) =>
+                t >= i * STEP_MS ? (
+                  <li key={i} className="flex gap-2 break-words">
+                    {s.ok ? <span className="text-fit">✓</span> : <span className="text-unclear">✗</span>}
+                    <span className="min-w-0 flex-1">
+                      <span className="text-ink">{s.tool}</span>
+                      <span className="text-faint">({shortArgs(s.args)})</span>
                     </span>
-                  </span>
-                </button>
+                    <span className="shrink-0 text-faint">{s.ms} ms</span>
+                  </li>
+                ) : null,
+              )}
+            </ul>
+          </details>
+        )}
+        {t >= answerStart && (
+          <div className={streaming ? "caret" : ""}>
+            <AnswerText text={partial} order={order} jobs={reply.jobs} onOpenJob={onOpenJob} />
+          </div>
+        )}
+        {t >= end && cited.length > 0 && (
+          <ol className="grid grid-cols-1 gap-3 md:grid-cols-2">
+            {cited.map((job, i) => (
+              <li key={job.id} className="rise" style={{ animationDelay: `${i * 70}ms` }}>
+                <JobCard job={job} onOpen={onOpenJob} compact index={i + 1} />
               </li>
-            );
-          })}
-        </ol>
-      )}
-      {t >= end && (
-        <p className="text-caption text-faint">
-          {reply.seconds}s · {reply.steps.length} tool call{reply.steps.length === 1 ? "" : "s"}
-          {reply.invented_ids.length > 0 && (
-            <span className="text-unclear"> · removed {reply.invented_ids.length} job reference(s) no tool returned</span>
-          )}
-        </p>
-      )}
+            ))}
+          </ol>
+        )}
+        {t >= end && reply.invented_ids.length > 0 && (
+          <p className="text-caption text-unclear">
+            Removed {reply.invented_ids.length} job reference(s) that no tool returned.
+          </p>
+        )}
+      </div>
     </div>
   );
 }
@@ -259,7 +379,7 @@ function AnswerText({ text, order, jobs, onOpenJob }: {
       blocks.push(
         <ul key={blocks.length} className="space-y-1.5">
           {list.map((l, i) => (
-            <li key={i} className="flex gap-2"><span className="text-faint">-</span><span className="min-w-0">{inline(l, order, jobs, onOpenJob)}</span></li>
+            <li key={i} className="flex gap-2.5"><span className="mt-[0.6em] h-1 w-1 shrink-0 rounded-full bg-faint" /><span className="min-w-0">{inline(l, order, jobs, onOpenJob)}</span></li>
           ))}
         </ul>,
       );
@@ -274,7 +394,7 @@ function AnswerText({ text, order, jobs, onOpenJob }: {
     if (line) blocks.push(<p key={blocks.length}>{inline(line.replace(/^#+\s*/, ""), order, jobs, onOpenJob)}</p>);
   }
   flush();
-  return <div className="space-y-2 text-ink">{blocks}</div>;
+  return <div className="space-y-3 text-body leading-relaxed text-ink">{blocks}</div>;
 }
 
 function inline(s: string, order: string[], jobs: Record<string, Job>, onOpenJob: (id: number) => void): ReactNode[] {
@@ -287,8 +407,8 @@ function inline(s: string, order: string[], jobs: Record<string, Job>, onOpenJob
         <button key={i} onClick={() => onOpenJob(Number(cite[1]))}
           title={job ? `${job.title}, ${job.company}` : `Job ${cite[1]}`}
           aria-label={job ? `Open ${job.title}, ${job.company}` : `Open job ${cite[1]}`}
-          className="mx-0.5 rounded px-0.5 text-caption text-accent underline-offset-2 hover:underline">
-          [{n}]
+          className="mx-0.5 inline-grid h-5 min-w-5 place-items-center rounded-md bg-accent-soft px-1 align-[0.1em] font-mono text-[0.6875rem] text-accent hover:bg-accent/20">
+          {n}
         </button>
       );
     }

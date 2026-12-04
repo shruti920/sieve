@@ -7,6 +7,7 @@ export type Job = {
   id: number;
   title: string;
   company: string;
+  domain?: string | null; // the company's website, for its logo
   url: string | null;
   location: string;
   level: string;
@@ -59,6 +60,7 @@ export type Stats = {
   decided_pct: number;
   companies: number;
   company_names: string[];
+  company_logos?: { name: string; domain: string | null }[];
   last_ingest: string | null;
 };
 
